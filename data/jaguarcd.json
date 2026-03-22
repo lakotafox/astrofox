@@ -1,0 +1,812 @@
+[
+  {
+    "id": 98989,
+    "name": "Ants",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96092,
+        "serial": "",
+        "goodTitle": "Ants (USA) (Unl)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "4.46 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98989",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98989"
+  },
+  {
+    "id": 98975,
+    "name": "Baldies",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.1",
+    "rating": "9.4",
+    "media": [
+      {
+        "mediaId": 96078,
+        "serial": "J9055E",
+        "goodTitle": "Baldies (USA) (Rev 1)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "27.02 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98975",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98975"
+  },
+  {
+    "id": 98976,
+    "name": "Battle Morph",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.8",
+    "media": [
+      {
+        "mediaId": 96079,
+        "serial": "J9017E",
+        "goodTitle": "Battle Morph (USA)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "232 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98976",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98976"
+  },
+  {
+    "id": 98999,
+    "name": "Battle Morph (Songbird)",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96102,
+        "serial": "J9017E",
+        "goodTitle": "Battle Morph (USA) (Songbird)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "232 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98999",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98999"
+  },
+  {
+    "id": 98977,
+    "name": "Blue Lightning",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.9",
+    "media": [
+      {
+        "mediaId": 96080,
+        "serial": "J9016E",
+        "goodTitle": "Blue Lightning (USA)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "203 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98977",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98977"
+  },
+  {
+    "id": 98998,
+    "name": "Blue Lightning (Alt)",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "8",
+    "media": [
+      {
+        "mediaId": 96101,
+        "serial": "J9016E",
+        "goodTitle": "Blue Lightning (USA) (En,Fr,De) (Alt)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "203 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98998",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98998"
+  },
+  {
+    "id": 98984,
+    "name": "BrainDead 13",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.1",
+    "media": [
+      {
+        "mediaId": 96087,
+        "serial": "",
+        "goodTitle": "BrainDead 13 (USA)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "241 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98984",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98984"
+  },
+  {
+    "id": 98997,
+    "name": "Dragon&#039;s Lair",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.6",
+    "media": [
+      {
+        "mediaId": 96100,
+        "serial": "",
+        "goodTitle": "Dragon's Lair (USA)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "251 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98997",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98997"
+  },
+  {
+    "id": 98990,
+    "name": "Fast Food 64",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96093,
+        "serial": "",
+        "goodTitle": "Fast Food 64 (USA) (Unl)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "3.97 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98990",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98990"
+  },
+  {
+    "id": 98991,
+    "name": "Fast Food 64: Holiday Snacks",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96094,
+        "serial": "",
+        "goodTitle": "Fast Food 64 - Holiday Snacks (USA) (Unl)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "4.38 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98991",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98991"
+  },
+  {
+    "id": 98993,
+    "name": "Frog Feast",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96096,
+        "serial": "",
+        "goodTitle": "Frog Feast (USA) (Unl)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "20.33 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98993",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98993"
+  },
+  {
+    "id": 98992,
+    "name": "Frogz 64",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96095,
+        "serial": "",
+        "goodTitle": "Frogz 64 (USA) (Unl)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "4.03 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98992",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98992"
+  },
+  {
+    "id": 98978,
+    "name": "Highlander: The Last of the MacLeods",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.41",
+    "media": [
+      {
+        "mediaId": 96081,
+        "serial": "J9031E",
+        "goodTitle": "Highlander - The Last of the MacLeods (USA)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "265 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98978",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98978"
+  },
+  {
+    "id": 98979,
+    "name": "Hover Strike: Unconquered Lands",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.3",
+    "media": [
+      {
+        "mediaId": 96082,
+        "serial": "J9086E",
+        "goodTitle": "Hover Strike - Unconquered Lands (USA)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "231 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98979",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98979"
+  },
+  {
+    "id": 98985,
+    "name": "Iron Soldier 2 (Songbird)",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.7",
+    "media": [
+      {
+        "mediaId": 96088,
+        "serial": "JA910",
+        "goodTitle": "Iron Soldier 2 (USA) (Songbird)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "494 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98985",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98985"
+  },
+  {
+    "id": 98995,
+    "name": "Klax",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96098,
+        "serial": "",
+        "goodTitle": "Klax (USA) (Unl)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "3.88 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98995",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98995"
+  },
+  {
+    "id": 98981,
+    "name": "Myst",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96084,
+        "serial": "",
+        "goodTitle": "Myst (USA) (Demo)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "25.31 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98981",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98981"
+  },
+  {
+    "id": 98980,
+    "name": "Myst",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 96083,
+        "serial": "J9069E",
+        "goodTitle": "Myst (USA)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "206 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98980",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98980"
+  },
+  {
+    "id": 98983,
+    "name": "Myst (Alt)",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96086,
+        "serial": "",
+        "goodTitle": "Myst (USA) (Demo) (Alt)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "25.31 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98983",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98983"
+  },
+  {
+    "id": 98982,
+    "name": "Primal Rage",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.83",
+    "media": [
+      {
+        "mediaId": 96085,
+        "serial": "301108-0182",
+        "goodTitle": "Primal Rage (USA)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "188 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98982",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98982"
+  },
+  {
+    "id": 98988,
+    "name": "Robinson&#039;s Requiem",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96091,
+        "serial": "CF3007",
+        "goodTitle": "Robinson's Requiem (USA) (Unl)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "100 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98988",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98988"
+  },
+  {
+    "id": 98994,
+    "name": "Saucer Wars",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96097,
+        "serial": "",
+        "goodTitle": "Saucer Wars (USA) (Unl)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "4.18 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98994",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98994"
+  },
+  {
+    "id": 123680,
+    "name": "Simone",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121368,
+        "serial": "",
+        "goodTitle": "Simone (USA) (Unl)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "4.44 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123680",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123680"
+  },
+  {
+    "id": 98986,
+    "name": "Space Ace",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.2",
+    "media": [
+      {
+        "mediaId": 96089,
+        "serial": "",
+        "goodTitle": "Space Ace (USA)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "398 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98986",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98986"
+  },
+  {
+    "id": 98974,
+    "name": "Vid Grid",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "7",
+    "media": [
+      {
+        "mediaId": 96077,
+        "serial": "J9078E",
+        "goodTitle": "Vid Grid (USA)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "568 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98974",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98974"
+  },
+  {
+    "id": 98996,
+    "name": "World Tour Racing",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 96099,
+        "serial": "",
+        "goodTitle": "World Tour Racing (USA)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "280 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98996",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98996"
+  },
+  {
+    "id": 98987,
+    "name": "World Tour Racing (Songbird)",
+    "system": "JaguarCD",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96090,
+        "serial": "JA152",
+        "goodTitle": "World Tour Racing (USA) (Songbird)",
+        "crc": "",
+        "md5": "",
+        "sha1": "",
+        "zippedSize": "279 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=98987",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=98987"
+  }
+]

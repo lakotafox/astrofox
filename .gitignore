@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# copyrighted BIOS files
+/bios/
+
+# installer lives in its own repo
+/retrofox-setup/
+
+# plan files
+PLAN-*.md

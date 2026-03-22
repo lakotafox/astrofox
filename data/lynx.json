@@ -1,0 +1,3698 @@
+[
+  {
+    "id": 90390,
+    "name": "[BIOS] Atari Lynx",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86616,
+        "serial": "",
+        "goodTitle": "[BIOS] Atari Lynx (World).lyx",
+        "crc": "0D973C9D",
+        "md5": "FCD403DB69F54290B51035D82F835E7B",
+        "sha1": "E4ED47FAE31693E016B081C6BDA48DA5B70D7CCB",
+        "zippedSize": "1 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90390",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90390"
+  },
+  {
+    "id": 90391,
+    "name": "A.P.B.",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9",
+    "media": [
+      {
+        "mediaId": 86617,
+        "serial": "",
+        "goodTitle": "A.P.B. (USA, Europe).lyx",
+        "crc": "F6FB48FB",
+        "md5": "B425941149874C6371C40E85CC5B6241",
+        "sha1": "C2BF00DE769895CBED03C056EB9C8FA1A7EA59EF",
+        "zippedSize": "180 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90391",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90391"
+  },
+  {
+    "id": 90392,
+    "name": "Alien vs Predator",
+    "system": "Lynx",
+    "region": "Europe",
+    "version": "1993-12-17",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86618,
+        "serial": "",
+        "goodTitle": "Alien vs Predator (Europe) (Proto) (1993-12-17).lyx",
+        "crc": "540E9BB7",
+        "md5": "8CE6C739D30D6C5BA197FCDD73D5EAD5",
+        "sha1": "27427ED186D034D71E100CBFF5D0072A717AF9E0",
+        "zippedSize": "170 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90392",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90392"
+  },
+  {
+    "id": 90393,
+    "name": "Awesome Golf",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "8",
+    "media": [
+      {
+        "mediaId": 86619,
+        "serial": "",
+        "goodTitle": "Awesome Golf (USA, Europe).lyx",
+        "crc": "0483CD2A",
+        "md5": "49D6EEB3C983246FF4D7034497F7095C",
+        "sha1": "74441B96CE5BF2BE68945FBE93BDA259F97816B7",
+        "zippedSize": "197 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90393",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90393"
+  },
+  {
+    "id": 123803,
+    "name": "Awesome Golf (Atari Lynx Collection 1)",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121513,
+        "serial": "",
+        "goodTitle": "Awesome Golf (World) (Atari Lynx Collection 1) (Unl).lyx",
+        "crc": "1D748006",
+        "md5": "DF30EAD07231CB0298A394F9A93C8517",
+        "sha1": "191FF4E5802BC688582EDEC382C6A72D72046A45",
+        "zippedSize": "197 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123803",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123803"
+  },
+  {
+    "id": 90394,
+    "name": "Baseball Heroes",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "8",
+    "media": [
+      {
+        "mediaId": 86620,
+        "serial": "",
+        "goodTitle": "Baseball Heroes (USA, Europe).lyx",
+        "crc": "3943C116",
+        "md5": "8C9A72DDBB5559293862684EC67BFA92",
+        "sha1": "B30A1FE12DC3E69E1A179A5E4D1799D93996FC24",
+        "zippedSize": "142 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90394",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90394"
+  },
+  {
+    "id": 90395,
+    "name": "Basketbrawl",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86621,
+        "serial": "",
+        "goodTitle": "Basketbrawl (USA, Europe).lyx",
+        "crc": "4161BB4A",
+        "md5": "F19B95E4835C5FBC44B180DBD3F024FC",
+        "sha1": "46AE8E1504E2944525D535280A3ED32E0873788A",
+        "zippedSize": "91 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90395",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90395"
+  },
+  {
+    "id": 123804,
+    "name": "Basketbrawl (Atari Lynx Collection 1)",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121514,
+        "serial": "",
+        "goodTitle": "Basketbrawl (World) (Atari Lynx Collection 1) (Unl).lyx",
+        "crc": "D0EE9038",
+        "md5": "8750CE92D816E18341D8D1B5D2509D11",
+        "sha1": "7F5E64FE35DA3C4FD217FFFF99A418E0D46B9067",
+        "zippedSize": "93 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123804",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123804"
+  },
+  {
+    "id": 90396,
+    "name": "Batman Returns",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "6.33",
+    "media": [
+      {
+        "mediaId": 86622,
+        "serial": "",
+        "goodTitle": "Batman Returns (USA, Europe).lyx",
+        "crc": "277F82C2",
+        "md5": "6E9BBFF3C7B66D3EC0411FFBE0E41DFD",
+        "sha1": "2E25B17A221D4D9598811FBF84AB0DA3016F26E4",
+        "zippedSize": "169 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90396",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90396"
+  },
+  {
+    "id": 90397,
+    "name": "Battle Wheels",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86623,
+        "serial": "",
+        "goodTitle": "Battle Wheels (USA, Europe).lyx",
+        "crc": "779FAECE",
+        "md5": "FDDECD756ABE5EAF613CA1DB31D51DF7",
+        "sha1": "4577550D20A22CB685D51B411396D5085A852BE6",
+        "zippedSize": "88 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90397",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90397"
+  },
+  {
+    "id": 90398,
+    "name": "Battlezone 2000",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86624,
+        "serial": "",
+        "goodTitle": "Battlezone 2000 (USA, Europe).lyx",
+        "crc": "30FEE726",
+        "md5": "D405EA54B77390B06222F9DAC7CEA827",
+        "sha1": "FB50DDEE638AA316C7EAE6D50961E3B69B112C4F",
+        "zippedSize": "137 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90398",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90398"
+  },
+  {
+    "id": 90399,
+    "name": "Bill &amp; Ted&#039;s Excellent Adventure",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "1",
+    "media": [
+      {
+        "mediaId": 86625,
+        "serial": "",
+        "goodTitle": "Bill & Ted's Excellent Adventure (USA, Europe).lyx",
+        "crc": "143A313E",
+        "md5": "87DFF4F4D5E1E4A7132D19F94D4E9B3A",
+        "sha1": "F09CE08D93A479FEACECEB79EB48B337AFF49FAE",
+        "zippedSize": "142 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90399",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90399"
+  },
+  {
+    "id": 90400,
+    "name": "Block Out",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86626,
+        "serial": "",
+        "goodTitle": "Block Out (USA, Europe).lyx",
+        "crc": "3CD75DF3",
+        "md5": "C81ABF2919EFFD525B83C2103B75E6CA",
+        "sha1": "AE177CF76953B7E0A56B03096BB5C9C9C9051177",
+        "zippedSize": "29 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90400",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90400"
+  },
+  {
+    "id": 90402,
+    "name": "Blue Lightning",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.4",
+    "media": [
+      {
+        "mediaId": 86628,
+        "serial": "",
+        "goodTitle": "Blue Lightning (World).lyx",
+        "crc": "DAF587B1",
+        "md5": "F7B4775771BC25D9053AF5C69A8C8B2A",
+        "sha1": "BE08076586F76DB368DB1769380DCBB6DE2A6513",
+        "zippedSize": "87 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90402",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90402"
+  },
+  {
+    "id": 90401,
+    "name": "Blue Lightning",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86627,
+        "serial": "",
+        "goodTitle": "Blue Lightning (World) (Demo).lyx",
+        "crc": "BFE36525",
+        "md5": "7C3CB287DE2D9F67FF342B4E42592732",
+        "sha1": "57ECE74AC94D65D86A960A44D9896E17B816BBDE",
+        "zippedSize": "87 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90401",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90401"
+  },
+  {
+    "id": 90403,
+    "name": "Bubble Trouble",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86629,
+        "serial": "",
+        "goodTitle": "Bubble Trouble (USA, Europe).lyx",
+        "crc": "333DAECE",
+        "md5": "90841F8FED54862F8A8750DDF212EB84",
+        "sha1": "CB9F78FFB02216979A03ABB66301E4D3A8F01BFE",
+        "zippedSize": "113 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90403",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90403"
+  },
+  {
+    "id": 90404,
+    "name": "Cabal",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86630,
+        "serial": "",
+        "goodTitle": "Cabal (USA) (Demo).lyx",
+        "crc": "F8158766",
+        "md5": "3615DD6B8B805E193107B39C5A92B1F9",
+        "sha1": "E7ACC3D4F69F31028C0DF7B9DA1A434BAF60E8E8",
+        "zippedSize": "52 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90404",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90404"
+  },
+  {
+    "id": 90405,
+    "name": "California Games",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.5",
+    "media": [
+      {
+        "mediaId": 86631,
+        "serial": "",
+        "goodTitle": "California Games (World).lyx",
+        "crc": "A08F0B59",
+        "md5": "73E02BB77DCF857A6578F0E24B4ECB9E",
+        "sha1": "F13E010102CA527A9C393ACB52BB949A1BA93E3E",
+        "zippedSize": "104 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90405",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90405"
+  },
+  {
+    "id": 90406,
+    "name": "Centipede",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86632,
+        "serial": "",
+        "goodTitle": "Centipede (USA) (Proto).lyx",
+        "crc": "97501709",
+        "md5": "13CB869B95C67C532EFDD0E924E37299",
+        "sha1": "59A5185203E3550B1CAD7B28489915BC8DE80851",
+        "zippedSize": "10 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90406",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90406"
+  },
+  {
+    "id": 90407,
+    "name": "Checkered Flag",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86633,
+        "serial": "",
+        "goodTitle": "Checkered Flag (USA, Europe).lyx",
+        "crc": "19C5A7A5",
+        "md5": "85B33C5E5985AB041ECC44555A8CFB42",
+        "sha1": "F115BB5F98992D98C8D11B1DAA68BB1961B59660",
+        "zippedSize": "150 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90407",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90407"
+  },
+  {
+    "id": 90408,
+    "name": "Chip&#039;s Challenge",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.75",
+    "media": [
+      {
+        "mediaId": 86634,
+        "serial": "",
+        "goodTitle": "Chip's Challenge (World).lyx",
+        "crc": "6A5F53ED",
+        "md5": "24611D1445EBD34AB79FB0AE996FF4E4",
+        "sha1": "6A90E6627086E13D99BACBCAAFEA7AB2F6ABA8A0",
+        "zippedSize": "92 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90408",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90408"
+  },
+  {
+    "id": 92183,
+    "name": "Conquest of Zow",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 88409,
+        "serial": "",
+        "goodTitle": "Conquest of Zow (World) (Demo) (Unl).lyx",
+        "crc": "B02821FA",
+        "md5": "66EDCA3D95F0788AEE3C15260AD7C14E",
+        "sha1": "87B683653DFE76AF02A1920582B6362EE11A3715",
+        "zippedSize": "80 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=92183",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=92183"
+  },
+  {
+    "id": 90409,
+    "name": "Crystal Mines II",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86635,
+        "serial": "",
+        "goodTitle": "Crystal Mines II (USA, Europe).lyx",
+        "crc": "AEC474C8",
+        "md5": "B4ACBD3C544A0D92CC8AD1380BF8A810",
+        "sha1": "3364BDE38508C5C4FED5575295CC80C6F72EDEBE",
+        "zippedSize": "88 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90409",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90409"
+  },
+  {
+    "id": 123805,
+    "name": "Crystal Mines II: Buried Treasure",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121515,
+        "serial": "",
+        "goodTitle": "Crystal Mines II - Buried Treasure (World) (Unl).lyx",
+        "crc": "122EC861",
+        "md5": "B7627B8D70DF9CB3E75DA8E1A035C71A",
+        "sha1": "C0977CE9F22B0182B332AF96290A36F0E7B8FBE6",
+        "zippedSize": "112 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123805",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123805"
+  },
+  {
+    "id": 90410,
+    "name": "Daemon&#039;s Gate",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "0.1",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86636,
+        "serial": "",
+        "goodTitle": "Daemon's Gate (USA) (Proto 1).lyx",
+        "crc": "99729395",
+        "md5": "F8B4DEBD68EB0D7C578242FA74E1C593",
+        "sha1": "5A3A21EB5DE37367D294E057F70A1F325BF23C4A",
+        "zippedSize": "168 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 88875,
+        "serial": "",
+        "goodTitle": "Daemon's Gate (USA) (Proto 2).lyx",
+        "crc": "EF529ED4",
+        "md5": "F1C12B0C2284E7F7ABE948AA97B34AE1",
+        "sha1": "4BD08D8EDD5F551782EEDC4D32CF627B9FB16C8B",
+        "zippedSize": "101 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90410",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90410"
+  },
+  {
+    "id": 90411,
+    "name": "Desert Strike: Return to the Gulf",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86637,
+        "serial": "",
+        "goodTitle": "Desert Strike - Return to the Gulf (USA, Europe).lyx",
+        "crc": "B9AC1FE5",
+        "md5": "F764B88C44AFA8B5EBEFB8EB2E4D7B97",
+        "sha1": "3149D8BA5661FD61DC94D518A0CB6D7B3A8F319F",
+        "zippedSize": "149 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90411",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90411"
+  },
+  {
+    "id": 90412,
+    "name": "Dinolympics",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9",
+    "media": [
+      {
+        "mediaId": 86638,
+        "serial": "",
+        "goodTitle": "Dinolympics (USA, Europe).lyx",
+        "crc": "50386CFA",
+        "md5": "9496BE61FD0675553F05345C5FC2D15C",
+        "sha1": "0DAD2286934C6A317407DB066F00233C27F54BBE",
+        "zippedSize": "127 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90412",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90412"
+  },
+  {
+    "id": 90413,
+    "name": "Dirty Larry: Renegade Cop",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86639,
+        "serial": "",
+        "goodTitle": "Dirty Larry - Renegade Cop (USA, Europe).lyx",
+        "crc": "D565FBB7",
+        "md5": "8CD77BEC912C9B4DCEBD8A82DCF91A0B",
+        "sha1": "CA856DC880663D7F105AE5AA2FF160B9FC209F92",
+        "zippedSize": "183 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90413",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90413"
+  },
+  {
+    "id": 90414,
+    "name": "Double Dragon",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "8",
+    "media": [
+      {
+        "mediaId": 86640,
+        "serial": "",
+        "goodTitle": "Double Dragon (USA, Europe).lyx",
+        "crc": "FBFC0F05",
+        "md5": "0E91B7ED60BB47D569BA24DF671AD3A3",
+        "sha1": "7FC3663BEC878B138CFC51F14154823F9701C9E7",
+        "zippedSize": "173 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90414",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90414"
+  },
+  {
+    "id": 90415,
+    "name": "Dracula: The Undead",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9",
+    "media": [
+      {
+        "mediaId": 86641,
+        "serial": "",
+        "goodTitle": "Dracula - The Undead (USA, Europe).lyx",
+        "crc": "33BB74C7",
+        "md5": "3FF35996887C2FF95E275085EFBBBBED",
+        "sha1": "8F393F0FA8CE832E6298DB72F539CE4B961700E2",
+        "zippedSize": "171 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90415",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90415"
+  },
+  {
+    "id": 123806,
+    "name": "Dracula: The Undead (Atari Lynx Collection 1)",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121516,
+        "serial": "",
+        "goodTitle": "Dracula - The Undead (World) (Atari Lynx Collection 1) (Unl).lyx",
+        "crc": "A9449450",
+        "md5": "B99E7A58183A90B36F6997655DE9B2E9",
+        "sha1": "16E2FC5457EC728147247FBD19F3A41049E94026",
+        "zippedSize": "171 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123806",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123806"
+  },
+  {
+    "id": 90416,
+    "name": "Electrocop",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86642,
+        "serial": "",
+        "goodTitle": "Electrocop (World).lyx",
+        "crc": "BD97116B",
+        "md5": "C49CA94A908DB219224C6D5BAA206AB6",
+        "sha1": "5BD6614BC98A882EC2F465278FE4F1ED6A4E972B",
+        "zippedSize": "94 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90416",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90416"
+  },
+  {
+    "id": 90417,
+    "name": "European Soccer Challenge",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86643,
+        "serial": "",
+        "goodTitle": "European Soccer Challenge (USA, Europe).lyx",
+        "crc": "F83397F9",
+        "md5": "32E726AB7941EB1E833DCC4CF348A060",
+        "sha1": "F1D0390A36055EF2B7CB5F7CE44F622A63D82E80",
+        "zippedSize": "79 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90417",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90417"
+  },
+  {
+    "id": 90418,
+    "name": "Eye of the Beholder",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "0.1",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86644,
+        "serial": "",
+        "goodTitle": "Eye of the Beholder (USA) (Proto 1).lyx",
+        "crc": "6BCEAA9C",
+        "md5": "858480BB97D86A52B1CA17DC390A8BDC",
+        "sha1": "65C0517A59E0E93BAD91245EE8085B3483428707",
+        "zippedSize": "66 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90418",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90418"
+  },
+  {
+    "id": 90419,
+    "name": "Eye of the Beholder",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86645,
+        "serial": "",
+        "goodTitle": "Eye of the Beholder (World) (Unl).lyx",
+        "crc": "F1B307CB",
+        "md5": "7B3F49BDA3162FAC51A387905E6FB6F4",
+        "sha1": "CA3057AEFEFF15C1C73990D4CAE5ACA117878F61",
+        "zippedSize": "354 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90419",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90419"
+  },
+  {
+    "id": 90420,
+    "name": "Fat Bobby",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86646,
+        "serial": "",
+        "goodTitle": "Fat Bobby (USA, Europe).lyx",
+        "crc": "9034EE27",
+        "md5": "69ABD21C83390DAE54630919C3C150D0",
+        "sha1": "766ED1A28528535338E176559A145AFAFFACF3EF",
+        "zippedSize": "129 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90420",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90420"
+  },
+  {
+    "id": 90421,
+    "name": "Fidelity Ultimate Chess Challenge, The",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86647,
+        "serial": "",
+        "goodTitle": "Fidelity Ultimate Chess Challenge, The (USA, Europe).lyx",
+        "crc": "7E4B5945",
+        "md5": "19EB0CA77284B5D91A63EB02F6962930",
+        "sha1": "F6AFA50F161FFFE5975CF5688A9314B8039D940F",
+        "zippedSize": "43 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90421",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90421"
+  },
+  {
+    "id": 90422,
+    "name": "Friendly",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86648,
+        "serial": "",
+        "goodTitle": "Friendly (World) (Demo) (Unl).lyx",
+        "crc": "68B0A428",
+        "md5": "B6FF75C316D85967486A833E0F9ED8F0",
+        "sha1": "D792813CE2F752A2F583C54D056703506C5ACEDC",
+        "zippedSize": "27 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90422",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90422"
+  },
+  {
+    "id": 90423,
+    "name": "Full Court Press",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86649,
+        "serial": "",
+        "goodTitle": "Full Court Press (USA) (Proto).lyx",
+        "crc": "FF9E0126",
+        "md5": "BB25F72460164C2319993E87668D9C69",
+        "sha1": "6419332F565CF090313044C1815E540C72D8DD8A",
+        "zippedSize": "66 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90423",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90423"
+  },
+  {
+    "id": 90424,
+    "name": "Gates of Zendocon",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9",
+    "media": [
+      {
+        "mediaId": 86650,
+        "serial": "",
+        "goodTitle": "Gates of Zendocon (World).lyx",
+        "crc": "494CC568",
+        "md5": "D5BE9118BCB14243468001B08C4AA21A",
+        "sha1": "4EB4D3EB29231B2E36D8EF6EDE64A568F469C5FE",
+        "zippedSize": "89 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90424",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90424"
+  },
+  {
+    "id": 90425,
+    "name": "Gauntlet: The Third Encounter",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "8",
+    "media": [
+      {
+        "mediaId": 86651,
+        "serial": "",
+        "goodTitle": "Gauntlet - The Third Encounter (World).lyx",
+        "crc": "7F0EC7AD",
+        "md5": "0B572C0DFB938849EEEC39B2C9583547",
+        "sha1": "41D27F0717A93D05A9D3D1110F571F791D330F55",
+        "zippedSize": "96 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90425",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90425"
+  },
+  {
+    "id": 90426,
+    "name": "Gauntlet: The Third Encounter",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1990-06-04",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86652,
+        "serial": "",
+        "goodTitle": "Gauntlet - The Third Encounter (World) (Beta) (1990-06-04).lyx",
+        "crc": "DCD723E3",
+        "md5": "8815EA087AF1AA89B4F7B65BD3CB8534",
+        "sha1": "F2623DA3F8D762F4A834EEBBF0E521117EC39428",
+        "zippedSize": "96 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90426",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90426"
+  },
+  {
+    "id": 90427,
+    "name": "Geoduel",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86653,
+        "serial": "",
+        "goodTitle": "Geoduel (USA) (Demo).lyx",
+        "crc": "BD4BF2B0",
+        "md5": "AA9CE261CE613992699436F5CA800B2C",
+        "sha1": "0B304F14D0FDC1387E51B2C8A8546C88E5E12D11",
+        "zippedSize": "65 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90427",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90427"
+  },
+  {
+    "id": 90428,
+    "name": "Gordo 106",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86654,
+        "serial": "",
+        "goodTitle": "Gordo 106 (USA, Europe).lyx",
+        "crc": "D20A85FC",
+        "md5": "EB9B5B2B6160E5F3015BC2A669D886B6",
+        "sha1": "298163CF4355D0E8AABA264CD7DCD828B1FC6BEC",
+        "zippedSize": "208 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90428",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90428"
+  },
+  {
+    "id": 123807,
+    "name": "Gordo 106 (Atari Lynx Collection 1)",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121517,
+        "serial": "",
+        "goodTitle": "Gordo 106 (World) (Atari Lynx Collection 1) (Unl).lyx",
+        "crc": "6D7650C8",
+        "md5": "E24C3A15C1FDC9376BC69E6EB546DD57",
+        "sha1": "5C9A7D0083D146D4BA3EEAE6C3662F26030C524E",
+        "zippedSize": "208 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123807",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123807"
+  },
+  {
+    "id": 90429,
+    "name": "Guardians, The: Storm Over Doria",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "0.1",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 88876,
+        "serial": "",
+        "goodTitle": "Guardians, The - Storm Over Doria (USA) (Proto 1).lyx",
+        "crc": "0E335AA8",
+        "md5": "6419BD35B15BC190BF55DE3025300422",
+        "sha1": "9F02145A5640C4C373F45DCB5566E5AC36F32851",
+        "zippedSize": "159 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86655,
+        "serial": "",
+        "goodTitle": "Guardians, The - Storm Over Doria (USA) (Proto 2).lyx",
+        "crc": "8F0E72C6",
+        "md5": "69B58D4482C69B4658D443F00975DAE4",
+        "sha1": "31CADC20427C6BE236DB6024BCD280FC1661C235",
+        "zippedSize": "172 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90429",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90429"
+  },
+  {
+    "id": 90430,
+    "name": "Hard Drivin&#039;",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86656,
+        "serial": "",
+        "goodTitle": "Hard Drivin' (USA, Europe).lyx",
+        "crc": "6DF63834",
+        "md5": "C265F0DE8C5BD77DB8F9CF5A1F7AB68F",
+        "sha1": "6D33ABD50D46F900E8762D6E64B51E647EA98B07",
+        "zippedSize": "72 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90430",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90430"
+  },
+  {
+    "id": 90431,
+    "name": "Hockey",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86657,
+        "serial": "",
+        "goodTitle": "Hockey (USA, Europe).lyx",
+        "crc": "E8B45707",
+        "md5": "A08B8070AD613BDB2637162B3BF39574",
+        "sha1": "707AF2B63C75B777EC519B63F0B8E86565356357",
+        "zippedSize": "143 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90431",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90431"
+  },
+  {
+    "id": 90432,
+    "name": "Hydra",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86658,
+        "serial": "",
+        "goodTitle": "Hydra (USA, Europe).lyx",
+        "crc": "E3041C6C",
+        "md5": "76A48869C14FBCF85588001A1327253D",
+        "sha1": "FC0C7CABF3A2EE821F7441B71D19D52205F97721",
+        "zippedSize": "161 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90432",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90432"
+  },
+  {
+    "id": 90433,
+    "name": "Ishido: The Way of Stones",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86659,
+        "serial": "",
+        "goodTitle": "Ishido - The Way of Stones (USA, Europe).lyx",
+        "crc": "5CF8BBF0",
+        "md5": "ADDC6C0AE7B535839815B8E7F7FD0F11",
+        "sha1": "78C295AF3A57B5BD7D7E1D13AB13AD67885C4E89",
+        "zippedSize": "102 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90433",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90433"
+  },
+  {
+    "id": 123808,
+    "name": "Ishido: The Way of Stones (Atari Lynx Collection 1)",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121518,
+        "serial": "",
+        "goodTitle": "Ishido - The Way of Stones (World) (Atari Lynx Collection 1) (Unl).lyx",
+        "crc": "DF04D9AF",
+        "md5": "EAC36DDBEAD281FF14FF04BBF1BED179",
+        "sha1": "278FA8F552F98B838E409D800A3D7DE80A244BD2",
+        "zippedSize": "102 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123808",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123808"
+  },
+  {
+    "id": 90434,
+    "name": "Jimmy Connors&#039; Tennis",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "8.98",
+    "media": [
+      {
+        "mediaId": 86660,
+        "serial": "",
+        "goodTitle": "Jimmy Connors' Tennis (USA, Europe).lyx",
+        "crc": "2455B6CF",
+        "md5": "087E6ED018AD0573BD7CE3A91D34F2C9",
+        "sha1": "D9C4220653B2DFBD6B26C0A0C81C40CB3108EE85",
+        "zippedSize": "311 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90434",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90434"
+  },
+  {
+    "id": 123809,
+    "name": "Jimmy Connors&#039; Tennis (Atari Lynx Collection 1)",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121519,
+        "serial": "",
+        "goodTitle": "Jimmy Connors' Tennis (World) (Atari Lynx Collection 1) (Unl).lyx",
+        "crc": "0472F2DA",
+        "md5": "4ABC2121C9741DD81664992D5E2EF62F",
+        "sha1": "B872880E59465F65D026398076C3EB667BDCE6D8",
+        "zippedSize": "310 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123809",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123809"
+  },
+  {
+    "id": 90435,
+    "name": "Joust",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86661,
+        "serial": "",
+        "goodTitle": "Joust (USA, Europe).lyx",
+        "crc": "5DBA792A",
+        "md5": "440462507CF5CFFAA8D3D3A66F01AC6A",
+        "sha1": "EAD01F532BCAF535065DFD66B26D04B484D0066E",
+        "zippedSize": "77 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90435",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90435"
+  },
+  {
+    "id": 90436,
+    "name": "Klax",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.08",
+    "media": [
+      {
+        "mediaId": 86662,
+        "serial": "",
+        "goodTitle": "Klax (World).lyx",
+        "crc": "A53649F1",
+        "md5": "F96A0DDCC72C971226E8FDFD95607C88",
+        "sha1": "A1D2DC0771F4A30E539AB3261A21CC71ADC71550",
+        "zippedSize": "179 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90436",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90436"
+  },
+  {
+    "id": 90437,
+    "name": "Klax",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86663,
+        "serial": "",
+        "goodTitle": "Klax (World) (Beta).lyx",
+        "crc": "4D5D94F4",
+        "md5": "57043E8E79588C067118A4D5F307CD76",
+        "sha1": "B6CB710964A5FDD0A236BF38069BE40AA4037B6B",
+        "zippedSize": "143 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90437",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90437"
+  },
+  {
+    "id": 90438,
+    "name": "Krazy Ace: Miniature Golf",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86664,
+        "serial": "",
+        "goodTitle": "Krazy Ace - Miniature Golf (USA, Europe).lyx",
+        "crc": "BED5BA2B",
+        "md5": "7E82DB12A5749AB983E2F3C8BF4C0F6E",
+        "sha1": "20E9011C922F06D9C8823F15C71E005AC2268295",
+        "zippedSize": "72 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90438",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90438"
+  },
+  {
+    "id": 90439,
+    "name": "Kung Food",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86665,
+        "serial": "",
+        "goodTitle": "Kung Food (USA, Europe).lyx",
+        "crc": "CD1BD405",
+        "md5": "E5E42190918847B8C6056E78316EE91D",
+        "sha1": "AE1BD18B30DD9AE67472C4C532F4D65D23324555",
+        "zippedSize": "159 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90439",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90439"
+  },
+  {
+    "id": 90440,
+    "name": "Lemmings",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.43",
+    "media": [
+      {
+        "mediaId": 86666,
+        "serial": "",
+        "goodTitle": "Lemmings (USA, Europe).lyx",
+        "crc": "39B9B8CC",
+        "md5": "3CAE85572DF3B43F0220326BF4BB3C8B",
+        "sha1": "4D430B1AACF207A631F81B2089688B82267D0394",
+        "zippedSize": "233 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90440",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90440"
+  },
+  {
+    "id": 90442,
+    "name": "Loopz",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1992-09-16",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86669,
+        "serial": "",
+        "goodTitle": "Loopz (USA) (v0.04) (Proto) (1992-09-16).lyx",
+        "crc": "D2B07D4D",
+        "md5": "2D9B5D1FE7C868371357F42DBBF75131",
+        "sha1": "F9E2ECE48ED2EAB61743836922FA8805C3332B89",
+        "zippedSize": "89 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86668,
+        "serial": "",
+        "goodTitle": "Loopz (USA) (v0.06) (Proto) (1992-11-05).lyx",
+        "crc": "B1C25EF1",
+        "md5": "8399C8FBA48BA1A4389A96E75838DC49",
+        "sha1": "B43B0841A5D315D8E515CEAECE29875BA6F9AFBB",
+        "zippedSize": "110 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90442",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90442"
+  },
+  {
+    "id": 90444,
+    "name": "Lynx Casino",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86670,
+        "serial": "",
+        "goodTitle": "Lynx Casino (USA, Europe).lyx",
+        "crc": "1091A268",
+        "md5": "05D28AB0E92B19147E7F5EA88C6EFB6D",
+        "sha1": "4B82A9BC02330C9213C2BBD74D547D520C4E6FA3",
+        "zippedSize": "136 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90444",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90444"
+  },
+  {
+    "id": 90445,
+    "name": "Lynx II Production Test Program",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86671,
+        "serial": "",
+        "goodTitle": "Lynx II Production Test Program (USA).lyx",
+        "crc": "28ADA019",
+        "md5": "5D8FDFB15441CDFB8A1C66C243C486DA",
+        "sha1": "C0D35FCFAC44437CF3D6D56E6F8CEA0DCB12A296",
+        "zippedSize": "17 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90445",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90445"
+  },
+  {
+    "id": 90446,
+    "name": "Malibu Bikini Volleyball",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86672,
+        "serial": "",
+        "goodTitle": "Malibu Bikini Volleyball (USA, Europe).lyx",
+        "crc": "ABA6DA3D",
+        "md5": "280344C8B073895ECCE286D1B9D87D8B",
+        "sha1": "9C3D8037D347C0FF23D941EFF8B575A4F2F051DA",
+        "zippedSize": "169 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90446",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90446"
+  },
+  {
+    "id": 90447,
+    "name": "Malibu Bikini Volleyball",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1993-05-11",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86673,
+        "serial": "",
+        "goodTitle": "Malibu Bikini Volleyball (USA, Europe) (Beta) (1993-05-11).lyx",
+        "crc": "4329084A",
+        "md5": "98C851C7ED924E1C7123C60E5164819E",
+        "sha1": "452F9A150EFE77205CD0162264FC4AD3DEF7526C",
+        "zippedSize": "162 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90447",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90447"
+  },
+  {
+    "id": 123810,
+    "name": "Malibu Bikini Volleyball (Atari Lynx Collection 1)",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121520,
+        "serial": "",
+        "goodTitle": "Malibu Bikini Volleyball (World) (Atari Lynx Collection 1) (Unl).lyx",
+        "crc": "2FFDA0CC",
+        "md5": "9D635CA33A336AEEDE73F7EFBCB796F0",
+        "sha1": "53870183E1F6F5AE00FBD649E8F57566498FF7F2",
+        "zippedSize": "168 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123810",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123810"
+  },
+  {
+    "id": 90449,
+    "name": "Marlboro Go!",
+    "system": "Lynx",
+    "region": "Europe",
+    "version": "0.1",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86675,
+        "serial": "",
+        "goodTitle": "Marlboro Go! (Europe) (Proto 1).lyx",
+        "crc": "B17A36AD",
+        "md5": "748BDA71D1F8EE328B086EE21AC3C3F9",
+        "sha1": "D3FC3FF1843C3AD431AD053ADE9DBBE4A8F34822",
+        "zippedSize": "58 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90449",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90449"
+  },
+  {
+    "id": 90448,
+    "name": "Marlboro Go!",
+    "system": "Lynx",
+    "region": "Europe",
+    "version": "0.2",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86674,
+        "serial": "",
+        "goodTitle": "Marlboro Go! (Europe) (Proto 2).lyx",
+        "crc": "C3FA0D4D",
+        "md5": "194A3EEB876D2B74CC480F4D337D79B3",
+        "sha1": "26B18B706359B093D0B1BBCA4DBA9CD2D73E0372",
+        "zippedSize": "58 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90448",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90448"
+  },
+  {
+    "id": 123811,
+    "name": "Mines 2",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121521,
+        "serial": "",
+        "goodTitle": "Mines 2 (World) (Demo) (Unl).lyx",
+        "crc": "90C28F57",
+        "md5": "1B3D49F875AF891F6D705B7621E317F9",
+        "sha1": "5B3E7FB9B4E711B94A4DEBEB0534DB87E8077AA2",
+        "zippedSize": "5 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123811",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123811"
+  },
+  {
+    "id": 90450,
+    "name": "Ms. Pac-Man",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.33",
+    "media": [
+      {
+        "mediaId": 86676,
+        "serial": "",
+        "goodTitle": "Ms. Pac-Man (World).lyx",
+        "crc": "7DE3783A",
+        "md5": "192B6B764A3A1C7831E0A785FA4B5453",
+        "sha1": "FF644034CD840F8C13B643C44EC2C685290E0326",
+        "zippedSize": "43 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90450",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90450"
+  },
+  {
+    "id": 90451,
+    "name": "NFL Football",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "1",
+    "media": [
+      {
+        "mediaId": 86677,
+        "serial": "",
+        "goodTitle": "NFL Football (USA, Europe).lyx",
+        "crc": "006FD398",
+        "md5": "276B9BE28571189912F05D321FCB04EF",
+        "sha1": "CAEA445BDDCF75BCBE13920718279220D1ACB869",
+        "zippedSize": "128 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90451",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90451"
+  },
+  {
+    "id": 90452,
+    "name": "Ninja Gaiden",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.2",
+    "media": [
+      {
+        "mediaId": 86678,
+        "serial": "",
+        "goodTitle": "Ninja Gaiden (USA, Europe).lyx",
+        "crc": "22D47D51",
+        "md5": "7EC4063EB6C7C74600D6A16FB3A3BDBD",
+        "sha1": "A40B5DABFF9C2F6114FDBC587C72312704D7FABB",
+        "zippedSize": "169 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90452",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90452"
+  },
+  {
+    "id": 90453,
+    "name": "Ninja Gaiden III: The Ancient Ship of Doom",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86679,
+        "serial": "",
+        "goodTitle": "Ninja Gaiden III - The Ancient Ship of Doom (USA, Europe).lyx",
+        "crc": "F3E3F811",
+        "md5": "C9ED2A3BDEFD6D5FDF67302D87B5CFB2",
+        "sha1": "37861CC3025D9ADDBACE8D07C8F65961CBA29EAA",
+        "zippedSize": "244 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90453",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90453"
+  },
+  {
+    "id": 90454,
+    "name": "Ninja Nerd",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86680,
+        "serial": "",
+        "goodTitle": "Ninja Nerd (USA) (Demo).lyx",
+        "crc": "F428008D",
+        "md5": "0F8CA2827F6E05033BE0354692D5CC9B",
+        "sha1": "69F51159B6B4C1A454DDF78BD3CEF94548F4DB49",
+        "zippedSize": "85 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90454",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90454"
+  },
+  {
+    "id": 90455,
+    "name": "Pac-Land",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "8.75",
+    "media": [
+      {
+        "mediaId": 86681,
+        "serial": "",
+        "goodTitle": "Pac-Land (USA, Europe).lyx",
+        "crc": "AA50DD22",
+        "md5": "0A14754B351B4F11A1359E252B8EB992",
+        "sha1": "58B57835703E3145A54E1C0ADA38C9218BF4CD3D",
+        "zippedSize": "98 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90455",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90455"
+  },
+  {
+    "id": 90456,
+    "name": "Paperboy",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "8.75",
+    "media": [
+      {
+        "mediaId": 86682,
+        "serial": "",
+        "goodTitle": "Paperboy (World).lyx",
+        "crc": "4CDFBD57",
+        "md5": "2A59D2CA6D6F07BC2791BF349E2778EE",
+        "sha1": "537BAE2C336DC9925F10505D4040965CA7434F5D",
+        "zippedSize": "58 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90456",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90456"
+  },
+  {
+    "id": 90457,
+    "name": "Pinball Jam",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86683,
+        "serial": "",
+        "goodTitle": "Pinball Jam (USA, Europe).lyx",
+        "crc": "14D38CA7",
+        "md5": "29A248FBC87F477B49587581E29C1DC7",
+        "sha1": "D9F911DC35A6B70BA38569D47C96DA25FFC7F40E",
+        "zippedSize": "203 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90457",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90457"
+  },
+  {
+    "id": 90458,
+    "name": "Pit-Fighter",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86684,
+        "serial": "",
+        "goodTitle": "Pit-Fighter (USA, Europe).lyx",
+        "crc": "2393135F",
+        "md5": "5565889A9A8817F99EC6DDA322A70877",
+        "sha1": "30F8C7ACF41A988578768B251E88B636462752CB",
+        "zippedSize": "315 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90458",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90458"
+  },
+  {
+    "id": 90459,
+    "name": "Pit-Fighter",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1992-10-13",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86685,
+        "serial": "",
+        "goodTitle": "Pit-Fighter (USA, Europe) (Beta) (1992-10-13).lyx",
+        "crc": "E7A5A4D0",
+        "md5": "95581FD55A30557E2D2EC0419BB4BBB8",
+        "sha1": "457A97A914AD90F11B6FCBE6EDA11D29D9D4E016",
+        "zippedSize": "315 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90459",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90459"
+  },
+  {
+    "id": 90460,
+    "name": "Poker",
+    "system": "Lynx",
+    "region": "Europe",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86686,
+        "serial": "",
+        "goodTitle": "Poker (Europe) (Fr) (Proto).lyx",
+        "crc": "C45BCD62",
+        "md5": "AADB26F2A14EFBC1DCDDD3BCCD9026BF",
+        "sha1": "2F15242D1D144EC8970B6700630932DEF0E4203A",
+        "zippedSize": "50 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90460",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90460"
+  },
+  {
+    "id": 90461,
+    "name": "Pounce!",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86687,
+        "serial": "",
+        "goodTitle": "Pounce! (USA) (Proto).lyx",
+        "crc": "5D1ABFE7",
+        "md5": "CC2933862113E46AA21F68C0536115C2",
+        "sha1": "77649C82E5AAD890676700025976BCBA0C1EFF09",
+        "zippedSize": "75 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90461",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90461"
+  },
+  {
+    "id": 90462,
+    "name": "Power Factor",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86688,
+        "serial": "",
+        "goodTitle": "Power Factor (USA, Europe).lyx",
+        "crc": "99C42034",
+        "md5": "B29414B8C81CC9EF28EF2F7A09D6D876",
+        "sha1": "1AD5386F43F60D848A40EE1237E5BD153FAEA23F",
+        "zippedSize": "148 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90462",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90462"
+  },
+  {
+    "id": 123812,
+    "name": "Power Factor (Atari Lynx Collection 1)",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121522,
+        "serial": "",
+        "goodTitle": "Power Factor (World) (Atari Lynx Collection 1) (Unl).lyx",
+        "crc": "2B710874",
+        "md5": "1868BD6F37B64B92CC6483F6D74101B7",
+        "sha1": "B90408AEBA0EBF77642E78CF556A97717151F31C",
+        "zippedSize": "147 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123812",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123812"
+  },
+  {
+    "id": 123813,
+    "name": "Puzzler 2000",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121523,
+        "serial": "",
+        "goodTitle": "Puzzler 2000 (World) (Proto) (Unl).lyx",
+        "crc": "F6F43C87",
+        "md5": "80B035183CAE4F97D938E3A1FD126DAF",
+        "sha1": "5C909B705B594B7CF8C7DB940079D73C6B40EAD3",
+        "zippedSize": "55 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123813",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123813"
+  },
+  {
+    "id": 90463,
+    "name": "QIX",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86689,
+        "serial": "",
+        "goodTitle": "QIX (USA, Europe).lyx",
+        "crc": "B9881423",
+        "md5": "12E1EB0900402EF6DE8B72DDA5D22F47",
+        "sha1": "30B8369EA396347D4847990691D880C313AACAE7",
+        "zippedSize": "74 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90463",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90463"
+  },
+  {
+    "id": 90464,
+    "name": "Raiden",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86690,
+        "serial": "",
+        "goodTitle": "Raiden (USA) (Beta).lyx",
+        "crc": "BCD10C3A",
+        "md5": "ABFD6AE93C31E8F59AA934AD922CB4DD",
+        "sha1": "DF48F69A7257A40844812E5B0BDA9EFDF093B7F6",
+        "zippedSize": "108 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90464",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90464"
+  },
+  {
+    "id": 90466,
+    "name": "RAM cart (Program)",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86692,
+        "serial": "",
+        "goodTitle": "RAM cart (USA) (Proto) (Program).lyx",
+        "crc": "74EC2B2B",
+        "md5": "1CC118AD87487D9E7FBFA98C8AD09209",
+        "sha1": "2BEB2D2C8EA53BA299C0B10450A05E26276042DA",
+        "zippedSize": "5 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90466",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90466"
+  },
+  {
+    "id": 90467,
+    "name": "Rampage",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.31",
+    "media": [
+      {
+        "mediaId": 86693,
+        "serial": "",
+        "goodTitle": "Rampage (World).lyx",
+        "crc": "B10B7C8E",
+        "md5": "E0CB426257761C3688A866332ED48340",
+        "sha1": "771DBF246386DA37670324D34066671F3F43AC0E",
+        "zippedSize": "143 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90467",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90467"
+  },
+  {
+    "id": 90468,
+    "name": "Rampart",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.59",
+    "media": [
+      {
+        "mediaId": 86694,
+        "serial": "",
+        "goodTitle": "Rampart (USA, Europe).lyx",
+        "crc": "139F301D",
+        "md5": "D8045ED542D5E58C779C884E0930E16C",
+        "sha1": "3C3A0729BB4DDECF5E5FD2D9CED4671D2E0E702E",
+        "zippedSize": "188 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90468",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90468"
+  },
+  {
+    "id": 90469,
+    "name": "Road Riot 4WD",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "0.1",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 88880,
+        "serial": "",
+        "goodTitle": "Road Riot 4WD (USA) (Proto 1).lyx",
+        "crc": "BFECEFC3",
+        "md5": "E552D21050114EC3F441474E8FDED89C",
+        "sha1": "9A6B92EECA38C5333B1025730055190FE3BE4B64",
+        "zippedSize": "119 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 88879,
+        "serial": "",
+        "goodTitle": "Road Riot 4WD (USA) (Proto 2).lyx",
+        "crc": "ECCEA0D5",
+        "md5": "702E4D515D9F33698407B118C4CD373F",
+        "sha1": "F6D94F7DE242D20260985B30A252B24E7CF3884C",
+        "zippedSize": "145 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 88878,
+        "serial": "",
+        "goodTitle": "Road Riot 4WD (USA) (Proto 3).lyx",
+        "crc": "82555EEB",
+        "md5": "8E0680D9D484749297BD7F4CFD5B7354",
+        "sha1": "6B83802CC058066D0C3776E52E6944BF18035FD0",
+        "zippedSize": "148 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86695,
+        "serial": "",
+        "goodTitle": "Road Riot 4WD (USA) (Proto 4).lyx",
+        "crc": "69959A3B",
+        "md5": "9222E42A160924DEE0C87A67FDBC48D0",
+        "sha1": "63978DFD86782ACC101266D7BAB8677E32D7EA8F",
+        "zippedSize": "164 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90469",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90469"
+  },
+  {
+    "id": 90470,
+    "name": "RoadBlasters",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.8",
+    "media": [
+      {
+        "mediaId": 86696,
+        "serial": "",
+        "goodTitle": "RoadBlasters (World).lyx",
+        "crc": "6867E80C",
+        "md5": "39617EBB81F3C1DF27354C18571BD6C3",
+        "sha1": "20233381F12A48BC61B2C4B7A8F602A2C8EBC8BA",
+        "zippedSize": "198 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90470",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90470"
+  },
+  {
+    "id": 90471,
+    "name": "Robo-Squash",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86697,
+        "serial": "",
+        "goodTitle": "Robo-Squash (World).lyx",
+        "crc": "D1DFF2B2",
+        "md5": "F9FAA45E3C35E505249C3F9DF801737B",
+        "sha1": "144E4AA67BABC8F3E24C5547F8664C3C6CFF8601",
+        "zippedSize": "69 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90471",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90471"
+  },
+  {
+    "id": 90472,
+    "name": "Robotron 2084",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86698,
+        "serial": "",
+        "goodTitle": "Robotron 2084 (USA, Europe).lyx",
+        "crc": "7A6049B5",
+        "md5": "60C1DFBF112BBB2A49CF16EDDB191842",
+        "sha1": "04048AA47C0FF99647608D4D1CCF48BA881A0F89",
+        "zippedSize": "85 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90472",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90472"
+  },
+  {
+    "id": 90473,
+    "name": "Rolling Thunder",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86699,
+        "serial": "",
+        "goodTitle": "Rolling Thunder (USA) (Proto).lyx",
+        "crc": "467F8FD9",
+        "md5": "F72A01BF1F9662253EE1ABFC27CD05D2",
+        "sha1": "3A9CE2F7EF7889A993C9A8690D66E651B2A118D4",
+        "zippedSize": "34 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90473",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90473"
+  },
+  {
+    "id": 90474,
+    "name": "Rygar",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86700,
+        "serial": "",
+        "goodTitle": "Rygar (World).lyx",
+        "crc": "67E5BDBA",
+        "md5": "FF6FFF314446AB70DFECB21E2DE4A2F6",
+        "sha1": "8743769AF583AF681FD1D96AADB533D26B1B510D",
+        "zippedSize": "124 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90474",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90474"
+  },
+  {
+    "id": 90475,
+    "name": "S.T.U.N. Runner",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.92",
+    "media": [
+      {
+        "mediaId": 86701,
+        "serial": "",
+        "goodTitle": "S.T.U.N. Runner (USA, Europe).lyx",
+        "crc": "8595C40B",
+        "md5": "490F8063BBB299070C4ACEAB64195088",
+        "sha1": "AA570DBBF4682DA3297286FC69617C3C9ACA2F18",
+        "zippedSize": "206 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90475",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90475"
+  },
+  {
+    "id": 90476,
+    "name": "Scrapyard Dog",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9",
+    "media": [
+      {
+        "mediaId": 86702,
+        "serial": "",
+        "goodTitle": "Scrapyard Dog (USA, Europe).lyx",
+        "crc": "BE166F3B",
+        "md5": "0CF228912D2F8EEB29AA215ABF416F6D",
+        "sha1": "DF57CD7F119FA6AF8F9B24942F0F12314B301075",
+        "zippedSize": "175 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90476",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90476"
+  },
+  {
+    "id": 90477,
+    "name": "Shadow of the Beast",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "7",
+    "media": [
+      {
+        "mediaId": 86703,
+        "serial": "",
+        "goodTitle": "Shadow of the Beast (USA, Europe).lyx",
+        "crc": "EB78BAA3",
+        "md5": "F92D57198EF2DA30DBA63BDD7C15FF83",
+        "sha1": "8B891B5DAFBA71740294C8DC818717D3B00BE3A5",
+        "zippedSize": "186 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90477",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90477"
+  },
+  {
+    "id": 90478,
+    "name": "Shanghai",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86704,
+        "serial": "",
+        "goodTitle": "Shanghai (World).lyx",
+        "crc": "192BCD04",
+        "md5": "46634EB87E6380D4D10F7B80D177C1FF",
+        "sha1": "9E67E05545934A7D375597B0E8C469468C5748A4",
+        "zippedSize": "68 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90478",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90478"
+  },
+  {
+    "id": 90479,
+    "name": "Spacewar",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86705,
+        "serial": "",
+        "goodTitle": "Spacewar (USA) (Demo).lyx",
+        "crc": "59510CB3",
+        "md5": "8388B5140341EDCBA11CD0D4991D1578",
+        "sha1": "2ABA7CC0506A040C97FB58E77B7F7393D60B9983",
+        "zippedSize": "17 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90479",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90479"
+  },
+  {
+    "id": 90480,
+    "name": "Steel Talons",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86706,
+        "serial": "",
+        "goodTitle": "Steel Talons (USA, Europe).lyx",
+        "crc": "5B2308ED",
+        "md5": "8828C0042A1A397DE67C4E49042161FF",
+        "sha1": "773946365ECF3C862CFA21167750140E4B1ADAD2",
+        "zippedSize": "154 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90480",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90480"
+  },
+  {
+    "id": 90481,
+    "name": "Super Asteroids, Missile Command",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "7",
+    "media": [
+      {
+        "mediaId": 86707,
+        "serial": "",
+        "goodTitle": "Super Asteroids, Missile Command (USA, Europe).lyx",
+        "crc": "2DA7E2A8",
+        "md5": "67DD69E6FFAF61BC85243D272D9EE9D9",
+        "sha1": "D15C7382346CAE6296E83EF494A8AEC3ADAF949C",
+        "zippedSize": "77 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90481",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90481"
+  },
+  {
+    "id": 90482,
+    "name": "Super Off-Road",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "4",
+    "media": [
+      {
+        "mediaId": 86708,
+        "serial": "",
+        "goodTitle": "Super Off-Road (USA, Europe).lyx",
+        "crc": "690CAEB0",
+        "md5": "6CD23CB37C4C4C34EF4E197468462F3F",
+        "sha1": "9BF10EDFEDDE85467F159AFB48D02F1CA43BE8F4",
+        "zippedSize": "117 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90482",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90482"
+  },
+  {
+    "id": 90483,
+    "name": "Super Skweek",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86709,
+        "serial": "",
+        "goodTitle": "Super Skweek (USA, Europe).lyx",
+        "crc": "DFA61571",
+        "md5": "A19802BD3A7E390DAF7E2CBE5A81ED38",
+        "sha1": "D6C18BF5E625CBAC7434EF0D600AD0DA667F24CD",
+        "zippedSize": "163 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90483",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90483"
+  },
+  {
+    "id": 123814,
+    "name": "Super Skweek (Atari Lynx Collection 1)",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121524,
+        "serial": "",
+        "goodTitle": "Super Skweek (World) (Atari Lynx Collection 1) (Unl).lyx",
+        "crc": "3ED42BF4",
+        "md5": "A0CE66BC5653B481B6C9E2EC0AF08E92",
+        "sha1": "E52A48606A757D9848DD08EFA830C5252DE5B138",
+        "zippedSize": "163 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123814",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123814"
+  },
+  {
+    "id": 90484,
+    "name": "Switchblade II",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86710,
+        "serial": "",
+        "goodTitle": "Switchblade II (USA, Europe).lyx",
+        "crc": "13657705",
+        "md5": "4971DD8B47D3475DC8D31B5325C14459",
+        "sha1": "256D55E8E9478C53E340321C858DF6710A9F69A6",
+        "zippedSize": "105 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90484",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90484"
+  },
+  {
+    "id": 123815,
+    "name": "T-Tris (Pirate)",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121525,
+        "serial": "",
+        "goodTitle": "T-Tris (World) (Pirate).lyx",
+        "crc": "B6BBAB2E",
+        "md5": "AF4D97DA5D1E60E77573BCFC5BDFD1CC",
+        "sha1": "BB5ECDDB975387BC97039DD01F3841D7E451ACD6",
+        "zippedSize": "11 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123815",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123815"
+  },
+  {
+    "id": 123816,
+    "name": "T-Tris (Pirate) (Alt)",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 121526,
+        "serial": "",
+        "goodTitle": "T-Tris (World) (Pirate) (Alt).lyx",
+        "crc": "C46A3760",
+        "md5": "C2187B6535D603FCA803314F270A5DBF",
+        "sha1": "08AA8FD4E814FF05459EB1BB825372721A952C37",
+        "zippedSize": "11 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=123816",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=123816"
+  },
+  {
+    "id": 90485,
+    "name": "Todd&#039;s Adventures in Slime World",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.5",
+    "media": [
+      {
+        "mediaId": 86711,
+        "serial": "",
+        "goodTitle": "Todd's Adventures in Slime World (World).lyx",
+        "crc": "AE267E29",
+        "md5": "4581AC0418679567DCE041C88CC97719",
+        "sha1": "2B9C665456D17726EA57FD06CE2754A14382DC99",
+        "zippedSize": "75 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90485",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90485"
+  },
+  {
+    "id": 90486,
+    "name": "Toki",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.33",
+    "media": [
+      {
+        "mediaId": 86712,
+        "serial": "",
+        "goodTitle": "Toki (USA, Europe).lyx",
+        "crc": "156A4A4C",
+        "md5": "EC46311F47276E20CC43228C96D119A1",
+        "sha1": "242FEE76EA2AE263511DF5D8BD3F7B0DDC81757D",
+        "zippedSize": "186 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90486",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90486"
+  },
+  {
+    "id": 90487,
+    "name": "Tournament Cyberball",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86713,
+        "serial": "",
+        "goodTitle": "Tournament Cyberball (USA, Europe).lyx",
+        "crc": "0590A9E3",
+        "md5": "391DFABA9AB8B9B60E9D8CA2A73F5711",
+        "sha1": "E63CC54E34840A4E3C1AA5BBCE4E406895E44534",
+        "zippedSize": "120 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90487",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90487"
+  },
+  {
+    "id": 90488,
+    "name": "Turbo Sub",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86714,
+        "serial": "",
+        "goodTitle": "Turbo Sub (USA, Europe).lyx",
+        "crc": "A4B924D6",
+        "md5": "8CAAAF56F95EE0BB610CA14AF2D12A61",
+        "sha1": "1186B3216830C5BBEAC6B39AAB1039EEF27F0785",
+        "zippedSize": "95 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90488",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90488"
+  },
+  {
+    "id": 90489,
+    "name": "Viking Child",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86715,
+        "serial": "",
+        "goodTitle": "Viking Child (USA, Europe).lyx",
+        "crc": "8D56828B",
+        "md5": "44D7C4EA6B8D930075F5B05C94B5F973",
+        "sha1": "47C32E4D816DDE797B6BBA2019F2E296BDAD02DD",
+        "zippedSize": "197 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90489",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90489"
+  },
+  {
+    "id": 90490,
+    "name": "Vindicators",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86716,
+        "serial": "",
+        "goodTitle": "Vindicators (USA) (Proto).lyx",
+        "crc": "6E084B3A",
+        "md5": "7ACF2074659B1B5717411E81E6C1A281",
+        "sha1": "750014090B3A74B1D65C7706097ED5268F6FA331",
+        "zippedSize": "64 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90490",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90490"
+  },
+  {
+    "id": 90491,
+    "name": "Warbirds",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "8",
+    "media": [
+      {
+        "mediaId": 86717,
+        "serial": "",
+        "goodTitle": "Warbirds (USA, Europe).lyx",
+        "crc": "B946BA49",
+        "md5": "E7F118AC59F985CEEA2ECFC0F17E9CC6",
+        "sha1": "2C376581AC20FB5DE8538B51820E1F007CCA8260",
+        "zippedSize": "88 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90491",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90491"
+  },
+  {
+    "id": 90492,
+    "name": "Wolfman (Kiosk)",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86718,
+        "serial": "",
+        "goodTitle": "Wolfman (USA) (Demo) (Kiosk).lyx",
+        "crc": "C5EBD679",
+        "md5": "F94FD30D1F1DA38F300A19DE3C624152",
+        "sha1": "EAEFA72C184C010AA32E1CDC60FAE9ACF543CDA1",
+        "zippedSize": "32 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90492",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90492"
+  },
+  {
+    "id": 90493,
+    "name": "World Class Soccer",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "7.5",
+    "media": [
+      {
+        "mediaId": 86719,
+        "serial": "",
+        "goodTitle": "World Class Soccer (USA, Europe).lyx",
+        "crc": "91233794",
+        "md5": "7FCF204013CBEDF7EAAF682FF5F216BA",
+        "sha1": "40100A0DB681B4EFCA4A491C88BF76A19105336F",
+        "zippedSize": "98 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90493",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90493"
+  },
+  {
+    "id": 90494,
+    "name": "Xenophobe",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86720,
+        "serial": "",
+        "goodTitle": "Xenophobe (World).lyx",
+        "crc": "9BED736D",
+        "md5": "69FB597CB4DB019C48FD2E0C1CC7B75C",
+        "sha1": "A1B4F7A4697310CAFEA1271BD4B41EEAFAE60FFA",
+        "zippedSize": "95 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90494",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90494"
+  },
+  {
+    "id": 90495,
+    "name": "Xybots",
+    "system": "Lynx",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.62",
+    "media": [
+      {
+        "mediaId": 86721,
+        "serial": "",
+        "goodTitle": "Xybots (USA, Europe).lyx",
+        "crc": "89E2A595",
+        "md5": "C145BFE904E5D56F479DF44204B255DA",
+        "sha1": "5FF3C39A6919DB6D2270BB22E80E7680550C47BA",
+        "zippedSize": "123 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90495",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90495"
+  },
+  {
+    "id": 90497,
+    "name": "Zaku",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86723,
+        "serial": "",
+        "goodTitle": "Zaku (World) (Beta) (Unl).lyx",
+        "crc": "B3747C71",
+        "md5": "52997DE9AF205728A0E17EA3475F7AE2",
+        "sha1": "530EA8C0A820746425017CBCC9F766531F5C6333",
+        "zippedSize": "68 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90497",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90497"
+  },
+  {
+    "id": 90496,
+    "name": "Zaku",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86722,
+        "serial": "",
+        "goodTitle": "Zaku (World) (Unl).lyx",
+        "crc": "4EA845DA",
+        "md5": "6B9D6872961B22DE6B1B0CCED65D8E3F",
+        "sha1": "2723C29B4E00DD76402E9FC4DC50CB59B673B507",
+        "zippedSize": "284 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90496",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90496"
+  },
+  {
+    "id": 90498,
+    "name": "Zarlor Mercenary",
+    "system": "Lynx",
+    "region": "World",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86724,
+        "serial": "",
+        "goodTitle": "Zarlor Mercenary (World).lyx",
+        "crc": "CB27199D",
+        "md5": "D008F41EC119E2C5C6A0782AEBF148A8",
+        "sha1": "7005CDFA0A2E4A9611266CE50493CBB32351E069",
+        "zippedSize": "113 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90498",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90498"
+  }
+]
