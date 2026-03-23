@@ -1,0 +1,4437 @@
+[
+  {
+    "manualId": 4192,
+    "name": "3 Ninjas Kick Back",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4193,
+    "name": "7th Saga, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2637,
+    "name": "7th Saga, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2763,
+    "name": "7th Saga, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4202,
+    "name": "A.S.P.: Air Strike Patrol",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4195,
+    "name": "Aaahh!!! Real Monsters",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4196,
+    "name": "ABC Monday Night Football",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4203,
+    "name": "ACME Animation Factory",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1604,
+    "name": "ActRaiser",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4197,
+    "name": "ActRaiser",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4198,
+    "name": "ActRaiser 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1605,
+    "name": "ActRaiser 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4201,
+    "name": "Addams Family Values",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4199,
+    "name": "Addams Family, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4200,
+    "name": "Addams Family, The: Pugsley's Scavenger Hunt",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2558,
+    "name": "Addams Family, The: Pugsley's Scavenger Hunt",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4228,
+    "name": "Advanced Dungeons & Dragons: Eye of the Beholder",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1763,
+    "name": "Advanced Dungeons & Dragons: Eye of the Beholder",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4204,
+    "name": "Adventures of Batman & Robin, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4205,
+    "name": "Adventures of Dr. Franken, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4206,
+    "name": "Adventures of Kid Kleets, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4207,
+    "name": "Adventures of Rocky and Bullwinkle and Friends, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4229,
+    "name": "Adventures of Yogi Bear",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4212,
+    "name": "Aero Fighters",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4208,
+    "name": "Aero the Acro-Bat",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4209,
+    "name": "Aero the Acro-Bat 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4210,
+    "name": "Aerobiz",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1615,
+    "name": "Aerobiz",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4211,
+    "name": "Aerobiz Supersonic",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4213,
+    "name": "Air Cavalry",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4217,
+    "name": "Al Unser Jr.'s Road to the Top",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4214,
+    "name": "Aladdin",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1620,
+    "name": "Aladdin",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2531,
+    "name": "Alien 3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4215,
+    "name": "Alien 3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4216,
+    "name": "Alien vs Predator",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4218,
+    "name": "American Gladiators",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4219,
+    "name": "American Tail, An: Fievel Goes West",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4220,
+    "name": "Andre Agassi Tennis",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4221,
+    "name": "Animaniacs",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2532,
+    "name": "Animaniacs",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2533,
+    "name": "Arcade's Greatest Hits: The Atari Collection 1",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4222,
+    "name": "Arcade's Greatest Hits: The Atari Collection 1",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4223,
+    "name": "Arcana",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2534,
+    "name": "Arcana",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4224,
+    "name": "Ardy Lightfoot",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4225,
+    "name": "Arkanoid: Doh It Again",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4226,
+    "name": "Art of Fighting",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2535,
+    "name": "Art of Fighting",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1633,
+    "name": "Axelay",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4227,
+    "name": "Axelay",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4258,
+    "name": "B.O.B.",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4230,
+    "name": "Ballz 3D: Fighting at Its Ballziest",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4231,
+    "name": "Barbie: Super Model",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4232,
+    "name": "Barkley Shut Up and Jam!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4234,
+    "name": "BASS Masters Classic",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4235,
+    "name": "BASS Masters Classic: Pro Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4233,
+    "name": "Bassin's Black Bass",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1642,
+    "name": "Batman Forever",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4236,
+    "name": "Batman Forever",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4237,
+    "name": "Batman Returns",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1643,
+    "name": "Batman Returns",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4238,
+    "name": "Battle Blaze",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4239,
+    "name": "Battle Cars",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4240,
+    "name": "Battle Clash",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1646,
+    "name": "Battle Clash",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4241,
+    "name": "Battle Grand Prix",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4242,
+    "name": "Battletoads in Battlemaniacs",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1648,
+    "name": "Battletoads in Battlemaniacs",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4243,
+    "name": "Battletoads-Double Dragon",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4244,
+    "name": "Bazooka Blitzkrieg",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4245,
+    "name": "Beauty and the Beast",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4246,
+    "name": "Beavis and Butt-Head",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4247,
+    "name": "Bebe's Kids",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4248,
+    "name": "Beethoven: The Ultimate Canine Caper!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1654,
+    "name": "Beethoven: The Ultimate Canine Caper!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4249,
+    "name": "Best of the Best: Championship Karate",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4250,
+    "name": "Big Sky Trooper",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4251,
+    "name": "Biker Mice from Mars",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4252,
+    "name": "Bill Laimbeer's Combat Basketball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4253,
+    "name": "Bill Walsh College Football",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4254,
+    "name": "BioMetal",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4255,
+    "name": "Blackthorne",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4256,
+    "name": "BlaZeon: The Bio-Cyborg Challenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4257,
+    "name": "Blues Brothers, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4259,
+    "name": "Bonkers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4260,
+    "name": "Boogerman: A Pick and Flick Adventure",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4261,
+    "name": "Boxing Legends of the Ring",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4263,
+    "name": "Brain Lord",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2804,
+    "name": "Brain Lord",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4262,
+    "name": "Brainies, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2825,
+    "name": "Bram Stoker's Dracula",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4264,
+    "name": "Bram Stoker's Dracula",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4265,
+    "name": "Brandish",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2805,
+    "name": "Brandish",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4266,
+    "name": "Brawl Brothers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4267,
+    "name": "BreakThru!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4268,
+    "name": "Breath of Fire",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2496,
+    "name": "Breath of Fire",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2536,
+    "name": "Breath of Fire",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2538,
+    "name": "Breath of Fire II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1676,
+    "name": "Breath of Fire II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4269,
+    "name": "Breath of Fire II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4270,
+    "name": "Brett Hull Hockey",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4271,
+    "name": "Brett Hull Hockey 95",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4272,
+    "name": "Bronkie the Bronchiasaurus",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4273,
+    "name": "Brunswick World: Tournament of Champions",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4274,
+    "name": "Brutal: Paws of Fury",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4276,
+    "name": "Bubsy II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2539,
+    "name": "Bubsy II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1682,
+    "name": "Bubsy in: Claws Encounters of the Furred Kind",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4275,
+    "name": "Bubsy in: Claws Encounters of the Furred Kind",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4277,
+    "name": "Bugs Bunny: Rabbit Rampage",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2767,
+    "name": "Bugs Bunny: Rabbit Rampage",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4278,
+    "name": "Bulls vs Blazers and the NBA Playoffs",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4279,
+    "name": "Bust-A-Move",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4280,
+    "name": "Cacoma Knight in Bizyland",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4282,
+    "name": "Cal Ripken Jr. Baseball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4281,
+    "name": "California Games II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4283,
+    "name": "Cannondale Cup",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4284,
+    "name": "Capcom's MVP Football",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4285,
+    "name": "Capcom's Soccer Shootout",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4286,
+    "name": "Captain America and the Avengers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1693,
+    "name": "Captain America and the Avengers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4287,
+    "name": "Captain Commando",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4288,
+    "name": "Captain Novolin",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4289,
+    "name": "Carrier Aces",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4290,
+    "name": "Casper",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4291,
+    "name": "Castlevania: Dracula X",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1698,
+    "name": "Castlevania: Dracula X",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4294,
+    "name": "Champions: World Class Soccer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4292,
+    "name": "Championship Pool",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4293,
+    "name": "Championship Soccer '94",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4295,
+    "name": "Chavez",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4296,
+    "name": "Chavez II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4297,
+    "name": "Chessmaster, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1704,
+    "name": "Chessmaster, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4298,
+    "name": "Chester Cheetah: Too Cool to Fool",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4299,
+    "name": "Chester Cheetah: Wild Wild Quest",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4300,
+    "name": "Choplifter III: Rescue-Survive",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4301,
+    "name": "Chrono Trigger",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1708,
+    "name": "Chrono Trigger",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2540,
+    "name": "Chrono Trigger",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1709,
+    "name": "Chuck Rock",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4302,
+    "name": "Chuck Rock",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4303,
+    "name": "Clay Fighter",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4304,
+    "name": "Clay Fighter 2: Judgment Clay",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4305,
+    "name": "Clay Fighter: Tournament Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4306,
+    "name": "Claymates",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4307,
+    "name": "Cliffhanger",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4308,
+    "name": "Clue",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4309,
+    "name": "College Football USA 97",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4310,
+    "name": "College Slam",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1719,
+    "name": "College Slam",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4311,
+    "name": "Combatribes, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4312,
+    "name": "Congo's Caper",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4313,
+    "name": "Contra III: The Alien Wars",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1721,
+    "name": "Contra III: The Alien Wars",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4318,
+    "name": "Cool Spot",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4314,
+    "name": "Cool World",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4315,
+    "name": "CutThroat Island",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4317,
+    "name": "Cyber Spin",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4316,
+    "name": "Cybernator",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1724,
+    "name": "Cybernator",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4319,
+    "name": "D-Force",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4320,
+    "name": "Daffy Duck: The Marvin Missions",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4321,
+    "name": "Darius Twin",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1728,
+    "name": "Darius Twin",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4322,
+    "name": "David Crane's Amazing Tennis",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4323,
+    "name": "Death and Return of Superman, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4324,
+    "name": "Demolition Man",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4325,
+    "name": "Demon's Crest",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1732,
+    "name": "Demon's Crest",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4326,
+    "name": "Dennis the Menace",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4327,
+    "name": "Desert Strike: Return to the Gulf",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4328,
+    "name": "Dig & Spike Volleyball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4329,
+    "name": "DinoCity",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4330,
+    "name": "Dirt Trax FX",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4331,
+    "name": "Donkey Kong Country",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2482,
+    "name": "Donkey Kong Country",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2495,
+    "name": "Donkey Kong Country 2: Diddy's Kong Quest",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4332,
+    "name": "Donkey Kong Country 2: Diddy's Kong Quest",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4333,
+    "name": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1739,
+    "name": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1740,
+    "name": "Doom",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4334,
+    "name": "Doom",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4336,
+    "name": "Doom Troopers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4335,
+    "name": "Doomsday Warrior",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4337,
+    "name": "Double Dragon V: The Shadow Falls",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1743,
+    "name": "Double Dragon V: The Shadow Falls",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4341,
+    "name": "Dragon View",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4339,
+    "name": "Dragon's Lair",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4338,
+    "name": "Dragon: The Bruce Lee Story",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4340,
+    "name": "Drakkhen",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4342,
+    "name": "Dream T.V.",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4344,
+    "name": "Duel, The: Test Drive II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4343,
+    "name": "Dungeon Master",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1749,
+    "name": "Dungeon Master",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4355,
+    "name": "E.V.O.: Search for Eden",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4360,
+    "name": "Earth Defense Force",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2857,
+    "name": "EarthBound",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4345,
+    "name": "EarthBound",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4346,
+    "name": "Earthworm Jim",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4347,
+    "name": "Earthworm Jim 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1751,
+    "name": "Earthworm Jim 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4348,
+    "name": "Eek! The Cat",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4349,
+    "name": "Elite Soccer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4350,
+    "name": "Emmitt Smith Football",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2109,
+    "name": "Equinox",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4359,
+    "name": "Equinox",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4351,
+    "name": "ESPN Baseball Tonight",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4352,
+    "name": "ESPN National Hockey Night",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4353,
+    "name": "ESPN Speedworld",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4354,
+    "name": "ESPN Sunday Night NFL",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4358,
+    "name": "Exertainment Mountain Bike Rally",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4357,
+    "name": "Exertainment Mountain Bike Rally + Speed Racer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4356,
+    "name": "Extra Innings",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4361,
+    "name": "F-Zero",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1764,
+    "name": "F-Zero",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4362,
+    "name": "F1 Pole Position",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4363,
+    "name": "F1 ROC: Race of Champions",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4364,
+    "name": "F1-ROC II: Race of Champions",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4365,
+    "name": "Faceball 2000",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4366,
+    "name": "Family Dog",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4367,
+    "name": "Family Feud",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4368,
+    "name": "Fatal Fury",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4370,
+    "name": "Fatal Fury 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4369,
+    "name": "Fatal Fury Special",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1776,
+    "name": "FIFA International Soccer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4372,
+    "name": "FIFA International Soccer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4373,
+    "name": "FIFA Soccer 96",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4371,
+    "name": "FIFA Soccer 97",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4374,
+    "name": "Fighter's History",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4375,
+    "name": "Final Fantasy II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1780,
+    "name": "Final Fantasy II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1781,
+    "name": "Final Fantasy III",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4376,
+    "name": "Final Fantasy III",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4377,
+    "name": "Final Fantasy: Mystic Quest",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1779,
+    "name": "Final Fantasy: Mystic Quest",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1782,
+    "name": "Final Fight",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4378,
+    "name": "Final Fight",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4379,
+    "name": "Final Fight 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1783,
+    "name": "Final Fight 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4380,
+    "name": "Final Fight 3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2779,
+    "name": "Final Fight 3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4381,
+    "name": "Final Fight Guy",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4382,
+    "name": "Firepower 2000",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4383,
+    "name": "FireStriker",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4384,
+    "name": "First Samurai",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4385,
+    "name": "Flashback: The Quest for Identity",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2541,
+    "name": "Flashback: The Quest for Identity",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4386,
+    "name": "Flintstones, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4387,
+    "name": "Flintstones, The: The Treasure of Sierra Madrock",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4388,
+    "name": "Football Fury",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4389,
+    "name": "Foreman for Real",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4390,
+    "name": "Frank Thomas Big Hurt Baseball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4391,
+    "name": "Frantic Flea",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4392,
+    "name": "Frogger",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4393,
+    "name": "Full Throttle: All-American Racing",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4394,
+    "name": "Fun 'n Games",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4407,
+    "name": "Garry Kitchen's Super Battletank: War in the Gulf",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4395,
+    "name": "Gemfire",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4396,
+    "name": "Genghis Khan II: Clan of the Gray Wolf",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4397,
+    "name": "George Foreman's KO Boxing",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4398,
+    "name": "Ghoul Patrol",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2776,
+    "name": "Ghoul Patrol",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4408,
+    "name": "Goal!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4399,
+    "name": "Gods",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4400,
+    "name": "Goof Troop",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4401,
+    "name": "GP-1",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1804,
+    "name": "GP-1",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4402,
+    "name": "GP-1: Part II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4403,
+    "name": "Gradius III",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2782,
+    "name": "Gradius III",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4404,
+    "name": "Great Circus Mystery Starring Mickey & Minnie, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4405,
+    "name": "Great Waldo Search, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1807,
+    "name": "Great Waldo Search, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4406,
+    "name": "GunForce",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4409,
+    "name": "Hagane: The Final Conflict",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4410,
+    "name": "HAL's Hole in One Golf",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4411,
+    "name": "Hammerlock Wrestling",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4412,
+    "name": "HardBall III",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4413,
+    "name": "Harley's Humongous Adventure",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1813,
+    "name": "Harley's Humongous Adventure",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2542,
+    "name": "Harvest Moon",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4414,
+    "name": "Harvest Moon",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4415,
+    "name": "Head-On Soccer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4416,
+    "name": "Hit the Ice: VHL - The Official Video Hockey League",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4417,
+    "name": "Home Alone",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4418,
+    "name": "Home Alone 2: Lost in New York",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2543,
+    "name": "Home Alone 2: Lost in New York",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4419,
+    "name": "Home Improvement: Power Tool Pursuit!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4420,
+    "name": "Hook",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4421,
+    "name": "Hunt for Red October, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4422,
+    "name": "Hurricanes",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4423,
+    "name": "Hyper V-Ball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4424,
+    "name": "HyperZone",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4425,
+    "name": "Ignition Factor, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4426,
+    "name": "Illusion of Gaia",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1828,
+    "name": "Illusion of Gaia",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2544,
+    "name": "Illusion of Gaia",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4427,
+    "name": "Imperium",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4428,
+    "name": "Incantation",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4429,
+    "name": "Incredible Crash Dummies, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4430,
+    "name": "Incredible Hulk, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4431,
+    "name": "Indiana Jones' Greatest Adventures",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4432,
+    "name": "Inindo: Way of the Ninja",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1834,
+    "name": "Inindo: Way of the Ninja",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1835,
+    "name": "Inspector Gadget",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4433,
+    "name": "Inspector Gadget",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4439,
+    "name": "International Superstar Soccer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4434,
+    "name": "International Superstar Soccer Deluxe",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4435,
+    "name": "International Tennis Tour",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4436,
+    "name": "Irem Skins Game, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4437,
+    "name": "Itchy & Scratchy Game, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4438,
+    "name": "Izzy's Quest for the Olympic Rings",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2629,
+    "name": "Izzy's Quest for the Olympic Rings",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1898,
+    "name": "J.R.R. Tolkien's The Lord of the Rings: Volume 1",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4459,
+    "name": "J.R.R. Tolkien's The Lord of the Rings: Volume 1",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4440,
+    "name": "Jack Nicklaus Golf",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4441,
+    "name": "James Bond Jr",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4442,
+    "name": "Jeopardy!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4443,
+    "name": "Jeopardy! Deluxe Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4444,
+    "name": "Jeopardy! Sports Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4445,
+    "name": "Jetsons, The: Invasion of the Planet Pirates",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4460,
+    "name": "Jim Lee's WildC.A.T.S: Covert-Action-Teams",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1850,
+    "name": "Jim Power: The Lost Dimension in 3D",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4448,
+    "name": "Jim Power: The Lost Dimension in 3D",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4446,
+    "name": "Jimmy Connors Pro Tennis Tour",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1848,
+    "name": "Jimmy Connors Pro Tennis Tour",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4447,
+    "name": "Jimmy Houston's Bass Tournament U.S.A.",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4449,
+    "name": "Joe & Mac",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4450,
+    "name": "Joe & Mac 2: Lost in the Tropics",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4451,
+    "name": "John Madden Football",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2545,
+    "name": "John Madden Football",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4452,
+    "name": "John Madden Football '93",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4453,
+    "name": "Judge Dredd",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4454,
+    "name": "Jungle Book, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4455,
+    "name": "Jungle Strike",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4456,
+    "name": "Jurassic Park",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2826,
+    "name": "Jurassic Park",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4457,
+    "name": "Jurassic Park Part 2: The Chaos Continues",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4458,
+    "name": "Justice League Task Force",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4461,
+    "name": "Ka-blooey",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4462,
+    "name": "Kawasaki Caribbean Challenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4463,
+    "name": "Kawasaki Superbike Challenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1865,
+    "name": "Ken Griffey Jr. Presents Major League Baseball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4465,
+    "name": "Ken Griffey Jr. Presents Major League Baseball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4466,
+    "name": "Ken Griffey Jr.'s Winning Run",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1864,
+    "name": "Kendo Rage",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4464,
+    "name": "Kendo Rage",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4467,
+    "name": "Kid Klown in Crazy Chase",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4468,
+    "name": "Killer Instinct",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1868,
+    "name": "Killer Instinct",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4469,
+    "name": "King Arthur & The Knights of Justice",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4470,
+    "name": "King Arthur's World",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1871,
+    "name": "King Arthur's World",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2778,
+    "name": "King of Dragons",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4471,
+    "name": "King of Dragons",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4472,
+    "name": "King of the Monsters",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1869,
+    "name": "King of the Monsters",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4473,
+    "name": "King of the Monsters 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2475,
+    "name": "Kirby Super Star",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4477,
+    "name": "Kirby Super Star",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4474,
+    "name": "Kirby's Avalanche",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4475,
+    "name": "Kirby's Dream Course",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2493,
+    "name": "Kirby's Dream Course",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4476,
+    "name": "Kirby's Dream Land 3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4478,
+    "name": "Knights of the Round",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4479,
+    "name": "Krusty's Super Fun House",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1879,
+    "name": "Krusty's Super Fun House",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4480,
+    "name": "Kyle Petty's No Fear Racing",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4481,
+    "name": "Lagoon",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4482,
+    "name": "Lamborghini American Challenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4483,
+    "name": "Last Action Hero",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4484,
+    "name": "Lawnmower Man, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1884,
+    "name": "Lawnmower Man, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4485,
+    "name": "Legend",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4486,
+    "name": "Legend of the Mystical Ninja, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1886,
+    "name": "Legend of the Mystical Ninja, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1887,
+    "name": "Legend of Zelda, The: A Link to the Past",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2573,
+    "name": "Legend of Zelda, The: A Link to the Past",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4487,
+    "name": "Legend of Zelda, The: A Link to the Past",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4488,
+    "name": "Lemmings",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2546,
+    "name": "Lemmings",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4489,
+    "name": "Lemmings 2: The Tribes",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4490,
+    "name": "Lester the Unlikely",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4491,
+    "name": "Lethal Enforcers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2547,
+    "name": "Lethal Enforcers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4492,
+    "name": "Lethal Weapon",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4493,
+    "name": "Liberty or Death",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1893,
+    "name": "Liberty or Death",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1894,
+    "name": "Lion King, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4494,
+    "name": "Lion King, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4495,
+    "name": "Lock On",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4496,
+    "name": "Looney Tunes B-Ball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4501,
+    "name": "Lord of Darkness",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4498,
+    "name": "Lost Vikings 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2574,
+    "name": "Lost Vikings, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4497,
+    "name": "Lost Vikings, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2806,
+    "name": "Lufia & the Fortress of Doom",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4499,
+    "name": "Lufia & the Fortress of Doom",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4500,
+    "name": "Lufia II: Rise of the Sinistrals",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1901,
+    "name": "Lufia II: Rise of the Sinistrals",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4521,
+    "name": "MACS Basic Rifle Marksmanship (v1.1e)",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1903,
+    "name": "Madden NFL '94",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4502,
+    "name": "Madden NFL '94",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4503,
+    "name": "Madden NFL 95",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1904,
+    "name": "Madden NFL 95",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1905,
+    "name": "Madden NFL 96",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4504,
+    "name": "Madden NFL 96",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4505,
+    "name": "Madden NFL 97",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1902,
+    "name": "Madden NFL 97",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4506,
+    "name": "Madden NFL 98",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4508,
+    "name": "Magic Boy",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4509,
+    "name": "Magic Sword",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4507,
+    "name": "Magical Quest Starring Mickey Mouse, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1910,
+    "name": "Mario Is Missing!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4510,
+    "name": "Mario Is Missing!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4511,
+    "name": "Mario Paint",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1911,
+    "name": "Mario Paint",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4512,
+    "name": "Mario's Early Years: Fun with Letters",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4513,
+    "name": "Mario's Early Years: Fun with Numbers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4514,
+    "name": "Mario's Early Years: Preschool Fun",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4515,
+    "name": "Mario's Time Machine",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4516,
+    "name": "Mark Davis' The Fishing Master",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4517,
+    "name": "Marvel Super Heroes in War of the Gems",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4522,
+    "name": "Mary Shelley's Frankenstein",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4518,
+    "name": "Mask, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4519,
+    "name": "Math Blaster: Episode 1",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4520,
+    "name": "Maui Mallard in Cold Shadow",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2834,
+    "name": "Maui Mallard in Cold Shadow",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4523,
+    "name": "Mecarobot Golf",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4524,
+    "name": "MechWarrior",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1923,
+    "name": "MechWarrior",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2548,
+    "name": "MechWarrior 3050",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4525,
+    "name": "MechWarrior 3050",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4526,
+    "name": "Mega Man 7",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2549,
+    "name": "Mega Man 7",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4527,
+    "name": "Mega Man Soccer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4528,
+    "name": "Mega Man X",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1927,
+    "name": "Mega Man X",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1928,
+    "name": "Mega Man X2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4529,
+    "name": "Mega Man X2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4530,
+    "name": "Mega Man X3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1929,
+    "name": "Mega Man X3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1930,
+    "name": "Metal Combat: Falcon's Revenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4531,
+    "name": "Metal Combat: Falcon's Revenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4532,
+    "name": "Metal Marines",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4533,
+    "name": "Metal Morph",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1932,
+    "name": "Metal Morph",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4534,
+    "name": "Metal Warriors",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4535,
+    "name": "Michael Andretti's Indy Car Challenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4536,
+    "name": "Michael Jordan: Chaos in the Windy City",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4537,
+    "name": "Mickey Mania: The Timeless Adventures of Mickey Mouse",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4538,
+    "name": "Mickey's Ultimate Challenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4539,
+    "name": "Micro Machines",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2550,
+    "name": "Micro Machines",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4540,
+    "name": "Might and Magic III: Isles of Terra",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4541,
+    "name": "Mighty Max",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4542,
+    "name": "Mighty Morphin Power Rangers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2551,
+    "name": "Mighty Morphin Power Rangers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4543,
+    "name": "Mighty Morphin Power Rangers: The Fighting Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4544,
+    "name": "Mighty Morphin Power Rangers: The Movie",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4545,
+    "name": "Miracle Piano Teaching System, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4546,
+    "name": "MLBPA Baseball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4547,
+    "name": "Mohawk & Headphone Jack",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4548,
+    "name": "Monopoly",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1948,
+    "name": "Monopoly",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1949,
+    "name": "Mortal Kombat",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4549,
+    "name": "Mortal Kombat",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4551,
+    "name": "Mortal Kombat 3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4550,
+    "name": "Mortal Kombat II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1950,
+    "name": "Mortal Kombat II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4552,
+    "name": "Mr. Do!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4553,
+    "name": "Mr. Nutz",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4554,
+    "name": "Ms. Pac-Man",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1955,
+    "name": "Ms. Pac-Man",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4555,
+    "name": "Musya: The Classic Japanese Tale of Horror",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4556,
+    "name": "Natsume Championship Wrestling",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4557,
+    "name": "NBA All-Star Challenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2552,
+    "name": "NBA All-Star Challenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4558,
+    "name": "NBA Give 'n Go",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4559,
+    "name": "NBA Hang Time",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4560,
+    "name": "NBA Jam",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4561,
+    "name": "NBA Jam: Tournament Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1962,
+    "name": "NBA Jam: Tournament Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2508,
+    "name": "NBA Jam: Tournament Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1963,
+    "name": "NBA Live 95",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4562,
+    "name": "NBA Live 95",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4563,
+    "name": "NBA Live 96",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4564,
+    "name": "NBA Live 97",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4565,
+    "name": "NBA Live 98",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4566,
+    "name": "NBA Showdown",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4567,
+    "name": "NCAA Basketball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1968,
+    "name": "NCAA Basketball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4568,
+    "name": "NCAA Final Four Basketball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4569,
+    "name": "NCAA Football",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2270,
+    "name": "New Horizons",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4571,
+    "name": "New Horizons",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4570,
+    "name": "Newman Haas IndyCar featuring Nigel Mansell",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4572,
+    "name": "NFL Football",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4573,
+    "name": "NFL Quarterback Club",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4574,
+    "name": "NFL Quarterback Club 96",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4575,
+    "name": "NHL '94",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1975,
+    "name": "NHL '94",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4576,
+    "name": "NHL 95",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4577,
+    "name": "NHL 96",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1977,
+    "name": "NHL 96",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1978,
+    "name": "NHL 97",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4578,
+    "name": "NHL 97",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4579,
+    "name": "NHL 98",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2132,
+    "name": "NHL Stanley Cup",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4581,
+    "name": "NHL Stanley Cup",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4580,
+    "name": "NHLPA Hockey 93",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1980,
+    "name": "NHLPA Hockey 93",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4582,
+    "name": "Nickelodeon GUTS",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4583,
+    "name": "Nigel Mansell's World Championship Racing",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2553,
+    "name": "Nigel Mansell's World Championship Racing",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2554,
+    "name": "Ninja Gaiden Trilogy",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4584,
+    "name": "Ninja Gaiden Trilogy",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4585,
+    "name": "Ninjawarriors",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4587,
+    "name": "No Escape",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4586,
+    "name": "Nobunaga's Ambition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1986,
+    "name": "Nobunaga's Ambition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4588,
+    "name": "Nolan Ryan's Baseball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4589,
+    "name": "Nosferatu",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2938,
+    "name": "Obitus",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4590,
+    "name": "Obitus",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4591,
+    "name": "Ogre Battle: The March of the Black Queen",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1993,
+    "name": "Ogre Battle: The March of the Black Queen",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4592,
+    "name": "Olympic Summer Games",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4593,
+    "name": "On the Ball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4594,
+    "name": "Operation Europe: Path to Victory 1939-45",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4595,
+    "name": "Operation Logic Bomb: The Ultimate Search & Destroy",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4596,
+    "name": "Operation Thunderbolt",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4597,
+    "name": "Oscar",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2003,
+    "name": "Out of This World",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4600,
+    "name": "Out of This World",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4599,
+    "name": "Out to Lunch",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4598,
+    "name": "Outlander",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4605,
+    "name": "P.T.O. II: Pacific Theater of Operations",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2008,
+    "name": "P.T.O. II: Pacific Theater of Operations",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2007,
+    "name": "P.T.O.: Pacific Theater of Operations",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4604,
+    "name": "P.T.O.: Pacific Theater of Operations",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4601,
+    "name": "Pac-Attack",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4602,
+    "name": "Pac-In-Time",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4603,
+    "name": "Pac-Man 2: The New Adventures",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2006,
+    "name": "Pac-Man 2: The New Adventures",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4606,
+    "name": "Packy & Marlon",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4607,
+    "name": "Pagemaster, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4608,
+    "name": "Paladin's Quest",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2011,
+    "name": "Paladin's Quest",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2012,
+    "name": "Paperboy 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4609,
+    "name": "Paperboy 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4610,
+    "name": "Peace Keepers, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4611,
+    "name": "PGA European Tour",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4612,
+    "name": "PGA Tour 96",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4613,
+    "name": "PGA Tour Golf",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2017,
+    "name": "PGA Tour Golf",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4614,
+    "name": "Phalanx",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4615,
+    "name": "Phantom 2040",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4616,
+    "name": "Pieces",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4617,
+    "name": "Pilotwings",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4618,
+    "name": "Pinball Dreams",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4619,
+    "name": "Pinball Fantasies",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4620,
+    "name": "Pink Goes to Hollywood",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4621,
+    "name": "Pinocchio",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4622,
+    "name": "Pirates of Dark Water, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4624,
+    "name": "Pit-Fighter",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4623,
+    "name": "Pitfall: The Mayan Adventure",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2555,
+    "name": "Pitfall: The Mayan Adventure",
+    "system": "SNES"
+  },
+  {
+    "manualId": 9124,
+    "name": "Plok",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4625,
+    "name": "Plok",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4626,
+    "name": "Pocky & Rocky",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2556,
+    "name": "Pocky & Rocky",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4627,
+    "name": "Pocky & Rocky 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4628,
+    "name": "Populous",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4629,
+    "name": "Porky Pig's Haunted Holiday",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2033,
+    "name": "Porky Pig's Haunted Holiday",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4630,
+    "name": "Power Instinct",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4631,
+    "name": "Power Moves",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4632,
+    "name": "Power Piggs of the Dark Age",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4633,
+    "name": "Power Rangers Zeo: Battle Racers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2557,
+    "name": "Power Rangers Zeo: Battle Racers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4634,
+    "name": "Prehistorik Man",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4635,
+    "name": "Primal Rage",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2039,
+    "name": "Primal Rage",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2040,
+    "name": "Prince of Persia",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4636,
+    "name": "Prince of Persia",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4637,
+    "name": "Prince of Persia 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2041,
+    "name": "Prince of Persia 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4638,
+    "name": "Pro Quarterback",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4639,
+    "name": "Pro Sport Hockey",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4640,
+    "name": "Push-Over",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4641,
+    "name": "Q-bert 3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4642,
+    "name": "R-Type III",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4643,
+    "name": "Race Drivin'",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4644,
+    "name": "Radical Psycho Machine Racing",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4645,
+    "name": "Radical Rex",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4646,
+    "name": "Raiden Trad",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4647,
+    "name": "Rampart",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4648,
+    "name": "Ranma 1-2: Hard Battle",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2053,
+    "name": "Ranma 1-2: Hard Battle",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4649,
+    "name": "RapJam: Volume One",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4650,
+    "name": "Realm",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4651,
+    "name": "Redline F-1 Racer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4652,
+    "name": "Relief Pitcher",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4653,
+    "name": "Ren & Stimpy Show, The: Buckeroo$!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4654,
+    "name": "Ren & Stimpy Show, The: Fire Dogs",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4655,
+    "name": "Ren & Stimpy Show, The: Time Warp",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4656,
+    "name": "Ren & Stimpy Show, The: Veediots!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4657,
+    "name": "Revolution X",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4658,
+    "name": "Rex Ronan: Experimental Surgeon",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4659,
+    "name": "Riddick Bowe Boxing",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4660,
+    "name": "Rise of the Phoenix",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4661,
+    "name": "Rise of the Robots",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4662,
+    "name": "Rival Turf!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2559,
+    "name": "Rival Turf!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4663,
+    "name": "Road Riot 4WD",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4664,
+    "name": "Road Runner's Death Valley Rally",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2070,
+    "name": "Road Runner's Death Valley Rally",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4665,
+    "name": "RoboCop 3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4666,
+    "name": "RoboCop Versus The Terminator",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4667,
+    "name": "Robotrek",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2073,
+    "name": "Robotrek",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2076,
+    "name": "Rock N' Roll Racing",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4670,
+    "name": "Rock N' Roll Racing",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2827,
+    "name": "Rocketeer, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4668,
+    "name": "Rocketeer, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4669,
+    "name": "Rocko's Modern Life: Spunky's Dangerous Day",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4671,
+    "name": "Rocky Rodent",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4672,
+    "name": "Roger Clemens' MVP Baseball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4673,
+    "name": "Romance of the Three Kingdoms II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2079,
+    "name": "Romance of the Three Kingdoms II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2080,
+    "name": "Romance of the Three Kingdoms III: Dragon of Destiny",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4674,
+    "name": "Romance of the Three Kingdoms III: Dragon of Destiny",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4675,
+    "name": "Romance of the Three Kingdoms IV: Wall of Fire",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4676,
+    "name": "Run Saber",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4694,
+    "name": "S.O.S: Sink or Swim",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4678,
+    "name": "Samurai Shodown",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2560,
+    "name": "Samurai Shodown",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4679,
+    "name": "Saturday Night Slam Masters",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4680,
+    "name": "Scooby-Doo Mystery",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2561,
+    "name": "Scooby-Doo Mystery",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4681,
+    "name": "seaQuest DSV",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4682,
+    "name": "Secret of Evermore",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2562,
+    "name": "Secret of Evermore",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2491,
+    "name": "Secret of Evermore",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2563,
+    "name": "Secret of Mana",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2088,
+    "name": "Secret of Mana",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4683,
+    "name": "Secret of Mana",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4684,
+    "name": "Shadowrun",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2092,
+    "name": "Shadowrun",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4685,
+    "name": "Shanghai II: Dragon's Eye",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4686,
+    "name": "Shaq-Fu",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4687,
+    "name": "Shien's Revenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1710,
+    "name": "Sid Meier's Civilization",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4677,
+    "name": "Sid Meier's Civilization",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4688,
+    "name": "Side Pocket",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4689,
+    "name": "SimAnt: The Electronic Ant Colony",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4690,
+    "name": "SimCity",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2098,
+    "name": "SimCity",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2564,
+    "name": "SimCity 2000: The Ultimate City Simulator",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4691,
+    "name": "SimCity 2000: The Ultimate City Simulator",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4692,
+    "name": "SimEarth: The Living Planet",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2100,
+    "name": "SimEarth: The Living Planet",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4693,
+    "name": "Simpsons, The: Bart's Nightmare",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2537,
+    "name": "Simpsons, The: Bart's Nightmare",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4695,
+    "name": "Skuljagger: Revolt of the Westicans",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4696,
+    "name": "Skyblazer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4697,
+    "name": "Smart Ball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4698,
+    "name": "Snow White in Happily Ever After",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4699,
+    "name": "Soldiers of Fortune",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4700,
+    "name": "Sonic Blast Man",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2110,
+    "name": "Sonic Blast Man",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4701,
+    "name": "Sonic Blast Man II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4702,
+    "name": "SOS",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4703,
+    "name": "Soul Blazer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2565,
+    "name": "Soul Blazer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4704,
+    "name": "Space Ace",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4705,
+    "name": "Space Football: One on One",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4706,
+    "name": "Space Invaders",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4707,
+    "name": "Space Megaforce",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4708,
+    "name": "Spanky's Quest",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4709,
+    "name": "Sparkster",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4710,
+    "name": "Spectre",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2566,
+    "name": "Spectre",
+    "system": "SNES"
+  },
+  {
+    "manualId": 3284,
+    "name": "Spectre",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4711,
+    "name": "Speed Racer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4712,
+    "name": "Speedy Gonzales: Los Gatos Bandidos",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4713,
+    "name": "Spider-Man",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4714,
+    "name": "Spider-Man: Venom - Maximum Carnage",
+    "system": "SNES"
+  },
+  {
+    "manualId": 1921,
+    "name": "Spider-Man: Venom - Maximum Carnage",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4715,
+    "name": "Spider-Man: X-Men - Arcade's Revenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4716,
+    "name": "Spindizzy Worlds",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4717,
+    "name": "Sporting News, The: Baseball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4718,
+    "name": "Sports Illustrated: Championship Football & Baseball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2133,
+    "name": "Star Fox",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4720,
+    "name": "Star Fox",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2768,
+    "name": "Star Fox",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4722,
+    "name": "Star Trek: Deep Space Nine - Crossroads of Time",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2817,
+    "name": "Star Trek: Deep Space Nine - Crossroads of Time",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2631,
+    "name": "Star Trek: Starfleet Academy - Starship Bridge Simulator",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4724,
+    "name": "Star Trek: Starfleet Academy - Starship Bridge Simulator",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4723,
+    "name": "Star Trek: The Next Generation - Future's Past",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2136,
+    "name": "Star Trek: The Next Generation - Future's Past",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4721,
+    "name": "Stargate",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2630,
+    "name": "Stargate",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4725,
+    "name": "Steel Talons",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4726,
+    "name": "Sterling Sharpe: End 2 End",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4727,
+    "name": "Stone Protectors",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4728,
+    "name": "Street Combat",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4731,
+    "name": "Street Fighter Alpha 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2567,
+    "name": "Street Fighter Alpha 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2142,
+    "name": "Street Fighter II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4729,
+    "name": "Street Fighter II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4730,
+    "name": "Street Fighter II Turbo",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2143,
+    "name": "Street Fighter II Turbo",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4733,
+    "name": "Street Racer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4719,
+    "name": "Street Sports: Jammit",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4732,
+    "name": "Street Sports: Street Hockey '95",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4734,
+    "name": "Strike Gunner S.T.G",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4735,
+    "name": "Stunt Race FX",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2147,
+    "name": "Stunt Race FX",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2148,
+    "name": "Sunset Riders",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4736,
+    "name": "Sunset Riders",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4737,
+    "name": "Super Adventure Island",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2492,
+    "name": "Super Adventure Island",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4738,
+    "name": "Super Adventure Island II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4739,
+    "name": "Super Alfred Chicken",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2151,
+    "name": "Super Alfred Chicken",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4740,
+    "name": "Super Aquatic Games Starring the Aquabats, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 3034,
+    "name": "Super Baseball 2020",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4194,
+    "name": "Super Baseball 2020",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4741,
+    "name": "Super Baseball Simulator 1.000",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4742,
+    "name": "Super Bases Loaded",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4743,
+    "name": "Super Bases Loaded 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4744,
+    "name": "Super Bases Loaded 3: License to Steal",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4805,
+    "name": "T2: The Arcade Game",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4806,
+    "name": "Taz-Mania",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4804,
+    "name": "Tecmo Secret of the Stars",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4807,
+    "name": "Tecmo Super Baseball",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4808,
+    "name": "Tecmo Super Bowl",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4809,
+    "name": "Tecmo Super Bowl II: Special Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4810,
+    "name": "Tecmo Super Bowl III: Final Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2224,
+    "name": "Tecmo Super Bowl III: Final Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4811,
+    "name": "Tecmo Super NBA Basketball (SNS-XM)",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4812,
+    "name": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2226,
+    "name": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2829,
+    "name": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4813,
+    "name": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4815,
+    "name": "Terminator 2: Judgment Day",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4814,
+    "name": "Terminator, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4818,
+    "name": "Tetris & Dr. Mario",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4816,
+    "name": "Tetris 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2572,
+    "name": "Tetris 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2592,
+    "name": "Tetris 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2231,
+    "name": "Tetris Attack",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4817,
+    "name": "Tetris Attack",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4819,
+    "name": "Thomas the Tank Engine & Friends",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4820,
+    "name": "Thunder Spirits",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2828,
+    "name": "Thunder Spirits",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4821,
+    "name": "Tick, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4824,
+    "name": "Time Trax",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4822,
+    "name": "Timecop",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4823,
+    "name": "Timeslip",
+    "system": "SNES"
+  },
+  {
+    "manualId": 3300,
+    "name": "Timeslip",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4825,
+    "name": "Timon & Pumbaa's Jungle Games",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4826,
+    "name": "Tin Star",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2240,
+    "name": "Tin Star",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4827,
+    "name": "Tiny Toon Adventures: Buster Busts Loose!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4828,
+    "name": "Tiny Toon Adventures: Wacky Sports Challenge",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4829,
+    "name": "TKO Super Championship Boxing",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4830,
+    "name": "TNN Bass Tournament of Champions",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2120,
+    "name": "Todd McFarlane's Spawn: The Video Game",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4832,
+    "name": "Todd McFarlane's Spawn: The Video Game",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4833,
+    "name": "Tom and Jerry",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4849,
+    "name": "Tommy Moe's Winter Extreme: Skiing and Snowboarding",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4834,
+    "name": "Tony Meola's Sidekicks Soccer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4835,
+    "name": "Top Gear",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4836,
+    "name": "Top Gear 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2248,
+    "name": "Top Gear 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4837,
+    "name": "Top Gear 3000",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4838,
+    "name": "Total Carnage",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4840,
+    "name": "Toy Story",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2251,
+    "name": "Toy Story",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4839,
+    "name": "Toys: Let the Toy Wars begin!",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4841,
+    "name": "Troddlers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4842,
+    "name": "Troy Aikman NFL Football",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4831,
+    "name": "True Golf Classics: Pebble Beach Golf Links",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4847,
+    "name": "True Golf Classics: Waialae Country Club",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4848,
+    "name": "True Golf Classics: Wicked 18",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4843,
+    "name": "True Lies",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2256,
+    "name": "True Lies",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4844,
+    "name": "Tuff E Nuff",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4845,
+    "name": "Turn and Burn: No-Fly Zone",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4846,
+    "name": "Twisted Tales of Spike McFang, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2575,
+    "name": "U.N. Squadron",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4858,
+    "name": "U.N. Squadron",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2810,
+    "name": "Ultima: Runes of Virtue II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4850,
+    "name": "Ultima: Runes of Virtue II",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2811,
+    "name": "Ultima: The Black Gate",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4852,
+    "name": "Ultima: The Black Gate",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4851,
+    "name": "Ultima: The False Prophet",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2809,
+    "name": "Ultima: The False Prophet",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4853,
+    "name": "Ultimate Fighter",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4854,
+    "name": "Ultimate Mortal Kombat 3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2267,
+    "name": "Ultimate Mortal Kombat 3",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4855,
+    "name": "Ultraman",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2266,
+    "name": "Ultraman",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4856,
+    "name": "Uncharted Waters",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2268,
+    "name": "Uncharted Waters",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4857,
+    "name": "Uniracers",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4859,
+    "name": "Untouchables, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4860,
+    "name": "Urban Strike",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2275,
+    "name": "Urban Strike",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2812,
+    "name": "Utopia: The Creation of a Nation",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4861,
+    "name": "Utopia: The Creation of a Nation",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4863,
+    "name": "Vegas Stakes",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2090,
+    "name": "Venom: Spider-Man - Separation Anxiety",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4862,
+    "name": "Venom: Spider-Man - Separation Anxiety",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4864,
+    "name": "Virtual Bart",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4865,
+    "name": "Vortex",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4867,
+    "name": "War 2410",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4868,
+    "name": "War 3010: The Revolution",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4869,
+    "name": "Wario's Woods",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4870,
+    "name": "Warlock",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4871,
+    "name": "WarpSpeed",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4872,
+    "name": "Wayne Gretzky and the NHLPA All-Stars",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4873,
+    "name": "Wayne's World",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4874,
+    "name": "WCW Super Brawl Wrestling",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4876,
+    "name": "We're Back! A Dinosaur's Story",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4875,
+    "name": "WeaponLord",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4877,
+    "name": "Wheel of Fortune",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4878,
+    "name": "Wheel of Fortune: Deluxe Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2577,
+    "name": "Wheel of Fortune: Deluxe Edition",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4880,
+    "name": "Where in the World Is Carmen Sandiego",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4879,
+    "name": "Where in Time Is Carmen Sandiego",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4881,
+    "name": "Whizz",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4882,
+    "name": "Wild Guns",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4883,
+    "name": "WildSnake",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4866,
+    "name": "Williams Arcade's Greatest Hits",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2886,
+    "name": "Wing Commander",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4884,
+    "name": "Wing Commander",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4885,
+    "name": "Wing Commander: The Secret Missions",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4886,
+    "name": "Wings 2: Aces High",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2301,
+    "name": "Wings 2: Aces High",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4902,
+    "name": "Winter Olympic Games: Lillehammer '94",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4887,
+    "name": "Wizard of Oz, The",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4888,
+    "name": "Wizardry V: Heart of the Maelstrom",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2813,
+    "name": "Wizardry V: Heart of the Maelstrom",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2304,
+    "name": "Wolfchild",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4889,
+    "name": "Wolfchild",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4890,
+    "name": "Wolfenstein 3-D",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2305,
+    "name": "Wolfenstein 3-D",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4891,
+    "name": "Wolverine: Adamantium Rage",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4892,
+    "name": "Wordtris",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2814,
+    "name": "Wordtris",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4893,
+    "name": "World Cup USA 94",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4894,
+    "name": "World Heroes",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4895,
+    "name": "World Heroes 2",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4896,
+    "name": "World League Soccer",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4897,
+    "name": "World Soccer 94: Road to Glory",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4898,
+    "name": "WWF Raw",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2314,
+    "name": "WWF Raw",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4899,
+    "name": "WWF Royal Rumble",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4900,
+    "name": "WWF Super WrestleMania",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2316,
+    "name": "WWF Super WrestleMania",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4901,
+    "name": "WWF WrestleMania: The Arcade Game",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4906,
+    "name": "X Zone",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4903,
+    "name": "X-Kaliber 2097",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4904,
+    "name": "X-Men: Mutant Apocalypse",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2579,
+    "name": "X-Men: Mutant Apocalypse",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4905,
+    "name": "Xardion",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4907,
+    "name": "Yoshi's Cookie",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2323,
+    "name": "Yoshi's Cookie",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4908,
+    "name": "Yoshi's Safari",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4909,
+    "name": "Young Merlin",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2325,
+    "name": "Young Merlin",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2576,
+    "name": "Ys III: Wanderers from Ys",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4910,
+    "name": "Ys III: Wanderers from Ys",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4911,
+    "name": "Zero the Kamikaze Squirrel",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4912,
+    "name": "Zombies Ate My Neighbors",
+    "system": "SNES"
+  },
+  {
+    "manualId": 2580,
+    "name": "Zombies Ate My Neighbors",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4913,
+    "name": "Zool: Ninja of the 'Nth' Dimension",
+    "system": "SNES"
+  },
+  {
+    "manualId": 4914,
+    "name": "Zoop",
+    "system": "SNES"
+  }
+]

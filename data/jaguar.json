@@ -1,0 +1,2744 @@
+[
+  {
+    "id": 90499,
+    "name": "[BIOS] Atari Jaguar",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86725,
+        "serial": "",
+        "goodTitle": "[BIOS] Atari Jaguar (World).j64",
+        "crc": "FB731AAA",
+        "md5": "BCFE348C565D9DEDB173822EE6850DEA",
+        "sha1": "F8991B0C385F4E5002FA2A7E2F5E61E8C5213356",
+        "zippedSize": "46 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90499",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90499"
+  },
+  {
+    "id": 90500,
+    "name": "[BIOS] Atari Jaguar CD",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86726,
+        "serial": "",
+        "goodTitle": "[BIOS] Atari Jaguar CD (World).j64",
+        "crc": "687068D5",
+        "md5": "77CD95C7AD06A39F4C59995094AA10F9",
+        "sha1": "73883E7A6E9B132452436F7AB1AEAEB0776428E5",
+        "zippedSize": "81 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90500",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90500"
+  },
+  {
+    "id": 90501,
+    "name": "[BIOS] Atari Jaguar Developer CD",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86727,
+        "serial": "",
+        "goodTitle": "[BIOS] Atari Jaguar Developer CD (World).j64",
+        "crc": "55A0669C",
+        "md5": "578DE34498CB9A40C5368B6F5CA80484",
+        "sha1": "D61B7B5912118F114EF00CF44966A5EF62E455A5",
+        "zippedSize": "81 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90501",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90501"
+  },
+  {
+    "id": 90502,
+    "name": "[BIOS] Atari Jaguar Stubulator &#039;93",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86728,
+        "serial": "",
+        "goodTitle": "[BIOS] Atari Jaguar Stubulator '93 (World).j64",
+        "crc": "E60277BB",
+        "md5": "B509E9C13BDC527EE7CE25C5B558BC0D",
+        "sha1": "8377FF6C6527721E2E7F8458314D782925CE4590",
+        "zippedSize": "49 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90502",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90502"
+  },
+  {
+    "id": 90503,
+    "name": "[BIOS] Atari Jaguar Stubulator &#039;94",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86729,
+        "serial": "",
+        "goodTitle": "[BIOS] Atari Jaguar Stubulator '94 (World).j64",
+        "crc": "8D15DBC6",
+        "md5": "25CA8D058ED03BDA3B357B7FA6A56970",
+        "sha1": "4F87982B6E16072E58A5653A3F763C8B4B3BFFCC",
+        "zippedSize": "49 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90503",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90503"
+  },
+  {
+    "id": 90504,
+    "name": "Aircars",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1994-11-14",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86730,
+        "serial": "",
+        "goodTitle": "Aircars (USA) (Beta) (1994-11-14).j64",
+        "crc": "53E35744",
+        "md5": "F68516A63647742E94096C128804DF26",
+        "sha1": "4E55A5991725A4B557F4DAF75A0FA38EC667217A",
+        "zippedSize": "1.05 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90504",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90504"
+  },
+  {
+    "id": 90505,
+    "name": "Alien vs Predator",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.85",
+    "media": [
+      {
+        "mediaId": 86731,
+        "serial": "",
+        "goodTitle": "Alien vs Predator (World).j64",
+        "crc": "DC187F82",
+        "md5": "96BC77CFD1B2DF85B5E6AE05594E74B0",
+        "sha1": "FD8C89250EBC1E403838B2E589D1F69E3FE2FE02",
+        "zippedSize": "2.87 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90505",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90505"
+  },
+  {
+    "id": 90506,
+    "name": "Alien vs Predator",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1994-04-08",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86734,
+        "serial": "",
+        "goodTitle": "Alien vs Predator (World) (v0.93) (Beta) (1994-04-08).j64",
+        "crc": "E65DA590",
+        "md5": "51AE6D493492EBF9CA3B3BD919E46FC4",
+        "sha1": "1189AA22A427D81EA0BD68BF58258C8B1089614B",
+        "zippedSize": "1.12 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86732,
+        "serial": "",
+        "goodTitle": "Alien vs Predator (World) (Beta) (1993-08-18).j64",
+        "crc": "3153D470",
+        "md5": "D126E7FA72C99EF92A132E4E1CE18B6C",
+        "sha1": "80ED1EE5B8ACADDFB64A5C0BBDA2BFC14BDB5DA5",
+        "zippedSize": "1.14 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86733,
+        "serial": "",
+        "goodTitle": "Alien vs Predator (World) (Beta) (1993-10-13).j64",
+        "crc": "B4E7BC59",
+        "md5": "750106D9EC9AA7FEA0326EB3397755DD",
+        "sha1": "261667E4AAB6239ECF3A416F5C2443BF092735CC",
+        "zippedSize": "157 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90506",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90506"
+  },
+  {
+    "id": 90509,
+    "name": "Atari Karts",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "7",
+    "media": [
+      {
+        "mediaId": 86735,
+        "serial": "",
+        "goodTitle": "Atari Karts (World).j64",
+        "crc": "E28756DE",
+        "md5": "CB492F093CD9E22A913D158741E8F00A",
+        "sha1": "9C96E6C2195CE56AA930E677A041B35BD9B8BC7E",
+        "zippedSize": "3.72 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90509",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90509"
+  },
+  {
+    "id": 90510,
+    "name": "Atari Karts",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86736,
+        "serial": "",
+        "goodTitle": "Atari Karts (World) (Beta).j64",
+        "crc": "52C996E0",
+        "md5": "F6AC0FEA7764CF4719005C49F2281024",
+        "sha1": "1BDAAA42B38F4C93A4ABA34930E3CA406AC976C9",
+        "zippedSize": "3.27 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90510",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90510"
+  },
+  {
+    "id": 90511,
+    "name": "Attack of the Mutant Penguins",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "7",
+    "media": [
+      {
+        "mediaId": 86737,
+        "serial": "",
+        "goodTitle": "Attack of the Mutant Penguins (World).j64",
+        "crc": "CD5BF827",
+        "md5": "3AB524A6A18F79B5E7FD0BB189FE8170",
+        "sha1": "01DC37E7A9D03246A93BCB8C6A3116CB6391ED31",
+        "zippedSize": "1.75 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90511",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90511"
+  },
+  {
+    "id": 90512,
+    "name": "Barkley Shut Up and Jam",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86738,
+        "serial": "",
+        "goodTitle": "Barkley Shut Up and Jam (USA) (Beta).j64",
+        "crc": "3A3B1FD2",
+        "md5": "A69B7A8A9A7A42B189AB48CE8E8587C1",
+        "sha1": "988897FD517EBD86742971205F3B29F9D70B5686",
+        "zippedSize": "1.44 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90512",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90512"
+  },
+  {
+    "id": 90513,
+    "name": "Breakout 2000",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "7",
+    "media": [
+      {
+        "mediaId": 86739,
+        "serial": "",
+        "goodTitle": "Breakout 2000 (USA, Europe).j64",
+        "crc": "B5604D40",
+        "md5": "73A03AC854E2E87EE7CA1C42EF64A301",
+        "sha1": "FE4C35C24BE8DF92F867B4FB42EB75A3FCC875E8",
+        "zippedSize": "1.04 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90513",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90513"
+  },
+  {
+    "id": 90514,
+    "name": "Breakout 2000",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86740,
+        "serial": "",
+        "goodTitle": "Breakout 2000 (USA, Europe) (Beta).j64",
+        "crc": "20DBFF9F",
+        "md5": "242D383C944C8649F57EFE30F8A84215",
+        "sha1": "C8F29D04DACCE1A83A1C93AB351737795D0F55DB",
+        "zippedSize": "1.05 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90514",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90514"
+  },
+  {
+    "id": 90515,
+    "name": "Brutal Sports Football",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.5",
+    "media": [
+      {
+        "mediaId": 86741,
+        "serial": "",
+        "goodTitle": "Brutal Sports Football (World).j64",
+        "crc": "BCB1A4BF",
+        "md5": "CE6005897FF5E9AA4E992C76628B21C6",
+        "sha1": "CDFEFDF28DD9127F7A9425088A1EE3EA88DFB618",
+        "zippedSize": "851 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90515",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90515"
+  },
+  {
+    "id": 90516,
+    "name": "Bubsy in Fractured Furry Tales",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "7.6",
+    "media": [
+      {
+        "mediaId": 86742,
+        "serial": "",
+        "goodTitle": "Bubsy in Fractured Furry Tales (World).j64",
+        "crc": "2E17D5DA",
+        "md5": "C3AD2C75C5339125661845720DA3895D",
+        "sha1": "752D6E1ED185F9DB49230F42319A573A44E32397",
+        "zippedSize": "1.9 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90516",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90516"
+  },
+  {
+    "id": 99000,
+    "name": "Burn Out",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "0.1",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96103,
+        "serial": "",
+        "goodTitle": "Burn Out (World) (Demo 1).j64",
+        "crc": "701E7BBE",
+        "md5": "9ABAB8833D8F5602070F088E3321635F",
+        "sha1": "03D7DE3E0B220CAB3F13871D1403816972627569",
+        "zippedSize": "62 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=99000",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=99000"
+  },
+  {
+    "id": 90569,
+    "name": "Burn Out (WCES 1995)",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "0.2",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86795,
+        "serial": "",
+        "goodTitle": "Burn Out (World) (Demo 2) (WCES 1995).j64",
+        "crc": "0F698FB3",
+        "md5": "4F7E1B03CCE05C75F91D12F7E751E1B2",
+        "sha1": "EE5FEA3B99177D9E88AEEDCAD8F01173F1062B87",
+        "zippedSize": "1.9 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90569",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90569"
+  },
+  {
+    "id": 90517,
+    "name": "Cannon Fodder",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "7",
+    "media": [
+      {
+        "mediaId": 86743,
+        "serial": "",
+        "goodTitle": "Cannon Fodder (World).j64",
+        "crc": "BDA405C6",
+        "md5": "4AA320637FFC598D7D9DB44085A88DF2",
+        "sha1": "0C195676BE099F4594CE1D5A38303F6CCE899DC5",
+        "zippedSize": "1.47 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90517",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90517"
+  },
+  {
+    "id": 90518,
+    "name": "Checkered Flag",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86744,
+        "serial": "",
+        "goodTitle": "Checkered Flag (World).j64",
+        "crc": "FA7775AE",
+        "md5": "C77BA1AF9705265D4C0070541A5C4787",
+        "sha1": "4D0CC8D248A8BD0FC4B8169C5D5772E59C073C59",
+        "zippedSize": "1.13 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90518",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90518"
+  },
+  {
+    "id": 90519,
+    "name": "Checkered Flag (CES 1993)",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86745,
+        "serial": "",
+        "goodTitle": "Checkered Flag (World) (Beta) (CES 1993).j64",
+        "crc": "CE94C0D5",
+        "md5": "B6162E77821433B474FC25BE89795211",
+        "sha1": "BF00EC1FCA2A97BEAF28D52140DF2006B1120C67",
+        "zippedSize": "45 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90519",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90519"
+  },
+  {
+    "id": 90521,
+    "name": "Club Drive",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86747,
+        "serial": "",
+        "goodTitle": "Club Drive (World) (Beta).j64",
+        "crc": "0E320385",
+        "md5": "B5EF0F2AA7AA14985CC7BEAEC483ED39",
+        "sha1": "93A29D894F5472EB755D13E721414A6BD9686C02",
+        "zippedSize": "191 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90521",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90521"
+  },
+  {
+    "id": 90520,
+    "name": "Club Drive",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86746,
+        "serial": "",
+        "goodTitle": "Club Drive (World).j64",
+        "crc": "EEE8D61D",
+        "md5": "403E9C8BF868213D1DAAE54F1BE62CB2",
+        "sha1": "6588F7D677463D0EF10CF905D44A2581FD9DD055",
+        "zippedSize": "1.71 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90520",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90520"
+  },
+  {
+    "id": 90522,
+    "name": "Cybermorph",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.1",
+    "rating": "8",
+    "media": [
+      {
+        "mediaId": 86748,
+        "serial": "",
+        "goodTitle": "Cybermorph (World) (Rev A).j64",
+        "crc": "BDE67498",
+        "md5": "1C2E3D172151DCAE3B3FC9A23084DCF2",
+        "sha1": "E00AB55F555FD1FE63B4FCE66A9B8FFE3485963E",
+        "zippedSize": "1.57 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 88881,
+        "serial": "",
+        "goodTitle": "Cybermorph (World) (Rev B).j64",
+        "crc": "ECF854E7",
+        "md5": "81DC55F1ABAA89F4B3D510CB4C2E5FE8",
+        "sha1": "C9AA59769DF207D85D9212D619C266C793C9063B",
+        "zippedSize": "731 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90522",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90522"
+  },
+  {
+    "id": 90523,
+    "name": "Cybermorph",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1993-08-23",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86749,
+        "serial": "",
+        "goodTitle": "Cybermorph (World) (Beta) (1993-08-23).j64",
+        "crc": "9EB389F9",
+        "md5": "0AD7CF284117042132E56B0A0A5AF3E7",
+        "sha1": "589EFBC772360FA51EDDC096A162C8D9FE7838D3",
+        "zippedSize": "334 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90523",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90523"
+  },
+  {
+    "id": 90526,
+    "name": "Defender 2000",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86752,
+        "serial": "",
+        "goodTitle": "Defender 2000 (World) (Beta).j64",
+        "crc": "952D07F0",
+        "md5": "37F38D240C9EB074872E62E3694BA453",
+        "sha1": "AE497F4839BDE6C12C87C651A80633A23D6D0713",
+        "zippedSize": "2.89 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90526",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90526"
+  },
+  {
+    "id": 90525,
+    "name": "Defender 2000",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86751,
+        "serial": "",
+        "goodTitle": "Defender 2000 (World).j64",
+        "crc": "27594C6A",
+        "md5": "939F2446E70D8B26F17B21E065AA7A30",
+        "sha1": "13A4084BD5BE1CCA21D83D4C26B5B8E5CF1A3E30",
+        "zippedSize": "3.02 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90525",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90525"
+  },
+  {
+    "id": 90527,
+    "name": "Doom",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.42",
+    "media": [
+      {
+        "mediaId": 86753,
+        "serial": "",
+        "goodTitle": "Doom (World).j64",
+        "crc": "5E2CDBC0",
+        "md5": "3A5878EA3F391174BECC37B037318804",
+        "sha1": "20DDF412E42A50D526CBBB6411BF0EC4516DB283",
+        "zippedSize": "2.42 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90527",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90527"
+  },
+  {
+    "id": 90528,
+    "name": "Double Dragon V: The Shadow Falls",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86754,
+        "serial": "",
+        "goodTitle": "Double Dragon V - The Shadow Falls (World).j64",
+        "crc": "348E6449",
+        "md5": "B50249BF2924AF134B45F59218E9B5DD",
+        "sha1": "D66B4E5F9AC27D53F0D781C741E420698630B9FC",
+        "zippedSize": "1.79 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90528",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90528"
+  },
+  {
+    "id": 90529,
+    "name": "Dragon: The Bruce Lee Story",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86755,
+        "serial": "",
+        "goodTitle": "Dragon - The Bruce Lee Story (World).j64",
+        "crc": "8FEA5AB0",
+        "md5": "DDB3EB3359ADB163B771C62E62B6DF9D",
+        "sha1": "DA7F5DAC4317AB0258F54DA436ABB8D89E530F27",
+        "zippedSize": "1.76 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90529",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90529"
+  },
+  {
+    "id": 90530,
+    "name": "Dragon: The Bruce Lee Story",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1994-09-26",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86756,
+        "serial": "",
+        "goodTitle": "Dragon - The Bruce Lee Story (World) (Beta) (1994-09-26).j64",
+        "crc": "A14F94AB",
+        "md5": "AFC5F1A4BCC0C7133C62854572DA559C",
+        "sha1": "298148131AF2A86BA5D5430B1B8982710CE68874",
+        "zippedSize": "1.75 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86757,
+        "serial": "",
+        "goodTitle": "Dragon - The Bruce Lee Story (World) (Beta) (1994-10-06).j64",
+        "crc": "83C6ACC0",
+        "md5": "DECC2FCBDBE6F5B1682AFD6C68708331",
+        "sha1": "8F556976F42C393858127D99112264E6A5A9AE19",
+        "zippedSize": "1.76 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90530",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90530"
+  },
+  {
+    "id": 90532,
+    "name": "Evolution: Dino Dudes",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86758,
+        "serial": "",
+        "goodTitle": "Evolution - Dino Dudes (World).j64",
+        "crc": "0EC5369D",
+        "md5": "D934ACB23E0D9EE46D2A050146B876B0",
+        "sha1": "179B511464ABCDA5A5DE9F971BD5CB5775D8C313",
+        "zippedSize": "1.94 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90532",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90532"
+  },
+  {
+    "id": 90533,
+    "name": "Fever Pitch Soccer",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86759,
+        "serial": "",
+        "goodTitle": "Fever Pitch Soccer (World) (En,Fr,De,Es,It).j64",
+        "crc": "3615AF6A",
+        "md5": "86C5CB8AC559B4F3A1E9AA883B06F98C",
+        "sha1": "5BE3DA69A64B779D064D139968FADBE1C475C715",
+        "zippedSize": "1.47 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90533",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90533"
+  },
+  {
+    "id": 90534,
+    "name": "Fight for Life",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86760,
+        "serial": "",
+        "goodTitle": "Fight for Life (USA, Europe).j64",
+        "crc": "B14C4753",
+        "md5": "2947E4E2009425A6AC8B26F14A8EEA92",
+        "sha1": "9F5B8844D58BB1C174DA4824EABBFD8616BA28D2",
+        "zippedSize": "2.44 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90534",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90534"
+  },
+  {
+    "id": 90535,
+    "name": "Fight for Life",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1995-03-22",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86761,
+        "serial": "",
+        "goodTitle": "Fight for Life (USA, Europe) (Beta) (1995-03-22).j64",
+        "crc": "59458199",
+        "md5": "C5D3D9510A9AB9EA9B44C6643BD48CE1",
+        "sha1": "37FE344383D7991D19BF2C862D29A20EAF1DA8EF",
+        "zippedSize": "2.39 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86762,
+        "serial": "",
+        "goodTitle": "Fight for Life (USA, Europe) (Beta) (1995-09-07).j64",
+        "crc": "036A25E6",
+        "md5": "8EF4CEA701ED5C774380A5F21BFB9062",
+        "sha1": "C92F1FF8EC83EBBE0F77F5A665169408DF53B528",
+        "zippedSize": "2.51 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90535",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90535"
+  },
+  {
+    "id": 90537,
+    "name": "Flashback: The Quest for Identity",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86763,
+        "serial": "",
+        "goodTitle": "Flashback - The Quest for Identity (World) (En,Fr).j64",
+        "crc": "DE55DCC7",
+        "md5": "D46B75D5A28FDA75BF2D6D79F12C9F27",
+        "sha1": "824613451BE0B99020FC02E5DBA15C45E76FC8C2",
+        "zippedSize": "1.24 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90537",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90537"
+  },
+  {
+    "id": 90538,
+    "name": "Flip Out!",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86764,
+        "serial": "",
+        "goodTitle": "Flip Out! (World).j64",
+        "crc": "892BC67C",
+        "md5": "DF6D6844C7617B989F5D377208CE6648",
+        "sha1": "886CBBAA434D6E1E7FC4401BB6D176C2788C4D19",
+        "zippedSize": "1.66 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90538",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90538"
+  },
+  {
+    "id": 90539,
+    "name": "High Voltage C Maze",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "10",
+    "media": [
+      {
+        "mediaId": 86765,
+        "serial": "",
+        "goodTitle": "High Voltage C Maze (USA) (Demo).j64",
+        "crc": "25F79B1F",
+        "md5": "9D23AA9568971BC05B9962A02C343749",
+        "sha1": "E99FF0ADD256BD45394C9ED8728E38B458CFE5E6",
+        "zippedSize": "441 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90539",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90539"
+  },
+  {
+    "id": 90540,
+    "name": "Hover Strike",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86766,
+        "serial": "",
+        "goodTitle": "Hover Strike (World).j64",
+        "crc": "4899628F",
+        "md5": "51D65CE8171DAF0A255A30B44DAC07CF",
+        "sha1": "94E615E7A57F7C08645322870121BB32310298F5",
+        "zippedSize": "1.29 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90540",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90540"
+  },
+  {
+    "id": 90541,
+    "name": "I-War",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86767,
+        "serial": "",
+        "goodTitle": "I-War (USA, Europe).j64",
+        "crc": "97EB4651",
+        "md5": "5A66B96EDE209F251B00E0E06723826C",
+        "sha1": "3DB485AAA28A817F468739A85E3F25741C3855AD",
+        "zippedSize": "1.7 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90541",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90541"
+  },
+  {
+    "id": 90542,
+    "name": "I-War",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1995-10-20",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86768,
+        "serial": "",
+        "goodTitle": "I-War (USA, Europe) (Beta) (1995-10-20).j64",
+        "crc": "5BFFA5AC",
+        "md5": "C4D58615CD0B0D949A8EB1A15529879D",
+        "sha1": "665395B4EEE589E890726B2FC8C51480CE69C6E1",
+        "zippedSize": "1.7 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90542",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90542"
+  },
+  {
+    "id": 90543,
+    "name": "International Sensible Soccer",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86769,
+        "serial": "",
+        "goodTitle": "International Sensible Soccer (World).j64",
+        "crc": "5A101212",
+        "md5": "6344BE281ACB1C86819A310C6A147AA6",
+        "sha1": "F0914BE41331E3045BBC04225044DC3C73FD9DE1",
+        "zippedSize": "1.13 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90543",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90543"
+  },
+  {
+    "id": 90544,
+    "name": "Iron Soldier",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.6",
+    "media": [
+      {
+        "mediaId": 86770,
+        "serial": "",
+        "goodTitle": "Iron Soldier (World).j64",
+        "crc": "08F15576",
+        "md5": "E9AAC34F010AAE4D0C781A34975D2AAF",
+        "sha1": "8BDEFC60DD1734315E1C145E29ABF41800F908CB",
+        "zippedSize": "1.65 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90544",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90544"
+  },
+  {
+    "id": 90545,
+    "name": "Jack Nicklaus Cyber Golf",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1994-07-04",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86771,
+        "serial": "",
+        "goodTitle": "Jack Nicklaus Cyber Golf (USA) (v0.02) (Proto) (1994-07-04).j64",
+        "crc": "7733F701",
+        "md5": "ADD439553EBC7A3E1D6C44EA855C1B31",
+        "sha1": "271E9411EB9E6C74240D254BDD7BAB9A039BC6D9",
+        "zippedSize": "1003 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90545",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90545"
+  },
+  {
+    "id": 90546,
+    "name": "Jack Nicklaus Cyber Golf",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1995-01-13",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86772,
+        "serial": "",
+        "goodTitle": "Jack Nicklaus Cyber Golf (USA) (v0.03) (Demo) (1995-01-13).j64",
+        "crc": "E20F0EEF",
+        "md5": "905B5DF8DE465C922543A1D0548E8101",
+        "sha1": "89306ADA943C87DA740E6166F1F53837566513E2",
+        "zippedSize": "107 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86773,
+        "serial": "",
+        "goodTitle": "Jack Nicklaus Cyber Golf (USA) (v0.04) (Demo) (1995-01-16).j64",
+        "crc": "BE5E9EF1",
+        "md5": "1EDE6EB5F3578BD31EE70375EB85DBD5",
+        "sha1": "CECEC725301D7540F9392618F4FC948DEF88D398",
+        "zippedSize": "107 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90546",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90546"
+  },
+  {
+    "id": 99001,
+    "name": "Jaguar Hockey Legends 2013",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96104,
+        "serial": "",
+        "goodTitle": "Jaguar Hockey Legends 2013 (World) (Unl).j64",
+        "crc": "7E90046E",
+        "md5": "A0A636E7092BBED8C51D25E30E88BDD4",
+        "sha1": "1D81E7C6CA15380D6B38C407FCBE3141F65DAC8D",
+        "zippedSize": "3.12 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=99001",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=99001"
+  },
+  {
+    "id": 90548,
+    "name": "Kasumi Ninja",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "3",
+    "media": [
+      {
+        "mediaId": 86774,
+        "serial": "",
+        "goodTitle": "Kasumi Ninja (World).j64",
+        "crc": "0957A072",
+        "md5": "7AD345DBFA5A7CD66B579B2DFFA6DDD0",
+        "sha1": "2327112B9C6F9B0E49C55DEF0ADB8119EE39CE29",
+        "zippedSize": "3.34 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90548",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90548"
+  },
+  {
+    "id": 90549,
+    "name": "Kasumi Ninja",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "0.01",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86775,
+        "serial": "",
+        "goodTitle": "Kasumi Ninja (World) (v0.01) (Beta).j64",
+        "crc": "EE9529EE",
+        "md5": "18089706398FC248003B3A60EFCE49CB",
+        "sha1": "3650143BD057DD39B96E0AD0207778353F17ABE7",
+        "zippedSize": "327 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86776,
+        "serial": "",
+        "goodTitle": "Kasumi Ninja (World) (v0.29) (Beta) (1994-05-24).j64",
+        "crc": "3D6C5D44",
+        "md5": "4A8BAB539789669787769BFE5527EC8A",
+        "sha1": "7C9C6EBC8C925AD5CA8769CE4963367C4A8C9607",
+        "zippedSize": "2.39 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90549",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90549"
+  },
+  {
+    "id": 90551,
+    "name": "Missile Command 3D",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86777,
+        "serial": "",
+        "goodTitle": "Missile Command 3D (World).j64",
+        "crc": "DA9C4162",
+        "md5": "3DD8EE48AFB83629C87EC0B6DE790C25",
+        "sha1": "3EA9053A63A3B0165CCEC91E85F0E699A998DC0A",
+        "zippedSize": "1.85 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90551",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90551"
+  },
+  {
+    "id": 90552,
+    "name": "Missile Command VR",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1995-07-05",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86778,
+        "serial": "",
+        "goodTitle": "Missile Command VR (World) (Beta) (1995-07-05).j64",
+        "crc": "5810CADB",
+        "md5": "72B89E485F51F2038F91D5CB499F5D80",
+        "sha1": "0E95613020D1B3A0AC76D994423C6F15DDFE9703",
+        "zippedSize": "1.82 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90552",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90552"
+  },
+  {
+    "id": 90554,
+    "name": "NBA Jam: Tournament Edition",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": "9.65",
+    "media": [
+      {
+        "mediaId": 86780,
+        "serial": "",
+        "goodTitle": "NBA Jam - Tournament Edition (USA, Europe).j64",
+        "crc": "0AC83D77",
+        "md5": "A302EF18EEDCB6C07DD7EA139C849EB7",
+        "sha1": "B9C8FF2D26FE1E91ECD6D59B9F3F76C5B5650F26",
+        "zippedSize": "2.83 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90554",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90554"
+  },
+  {
+    "id": 99002,
+    "name": "Painter",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1995-12-29",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 96105,
+        "serial": "",
+        "goodTitle": "Painter (World) (1995-12-29) (Unl).j64",
+        "crc": "5F9EF174",
+        "md5": "4442BC38C0C40CA91EF05BEA8D3D3801",
+        "sha1": "D7DCB3B07DCF586CDAE87443322FA1E672185C89",
+        "zippedSize": "32 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=99002",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=99002"
+  },
+  {
+    "id": 90556,
+    "name": "Pinball Fantasies",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "7",
+    "media": [
+      {
+        "mediaId": 86782,
+        "serial": "",
+        "goodTitle": "Pinball Fantasies (World).j64",
+        "crc": "5CFF14AB",
+        "md5": "94583CE1270F05F13B32A9FF0E8909DB",
+        "sha1": "4733CF2EDE2713467F2A80B052AB94EDF6DFE534",
+        "zippedSize": "1.61 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90556",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90556"
+  },
+  {
+    "id": 90557,
+    "name": "Pitfall: The Mayan Adventure",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86783,
+        "serial": "",
+        "goodTitle": "Pitfall - The Mayan Adventure (USA, Europe).j64",
+        "crc": "817A2273",
+        "md5": "C8AD07DF9FD386ABADB2C0CAC7381657",
+        "sha1": "25611B1CFF1384DB72CC5422DBE70555E5BBD32C",
+        "zippedSize": "2.06 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90557",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90557"
+  },
+  {
+    "id": 90558,
+    "name": "Plucky Duck in Hollywood Hijinks",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1994-10-28",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86784,
+        "serial": "",
+        "goodTitle": "Plucky Duck in Hollywood Hijinks (USA) (Proto) (1994-10-28).j64",
+        "crc": "4E77A83C",
+        "md5": "138D08EA481F34E27BD0128CB996D9FE",
+        "sha1": "032AA31CEF116BFBA8632C14BC2FCE5BC44FF137",
+        "zippedSize": "370 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90558",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90558"
+  },
+  {
+    "id": 90559,
+    "name": "Power Drive Rally",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86785,
+        "serial": "",
+        "goodTitle": "Power Drive Rally (World).j64",
+        "crc": "1660F070",
+        "md5": "98119EA7434FC21EA7B2462C5C602B50",
+        "sha1": "75EE0AB0DABA31284A1DFF27F3C247885F5A427A",
+        "zippedSize": "1.88 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90559",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90559"
+  },
+  {
+    "id": 90560,
+    "name": "Raiden",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.75",
+    "media": [
+      {
+        "mediaId": 86786,
+        "serial": "",
+        "goodTitle": "Raiden (World).j64",
+        "crc": "0509C85E",
+        "md5": "7F7AFC98EC2D88EB20C56582DC8B4351",
+        "sha1": "9D2F894DA3F25944C2F33E3A109AE8D0D951D329",
+        "zippedSize": "1.76 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 88882,
+        "serial": "",
+        "goodTitle": "Raiden (World) (Rev A).j64",
+        "crc": "31812799",
+        "md5": "126E966E6EAB39F72A24A16CC75E5C7F",
+        "sha1": "50CCF7043A702531A0E9EF86D629D5EDE5255C13",
+        "zippedSize": "1.8 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90560",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90560"
+  },
+  {
+    "id": 90562,
+    "name": "Rayman",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "0.1",
+    "rating": "1",
+    "media": [
+      {
+        "mediaId": 88883,
+        "serial": "",
+        "goodTitle": "Rayman (World) (Beta 1).j64",
+        "crc": "92743C49",
+        "md5": "07ABF02E9619811F867ECD1266388AA2",
+        "sha1": "DD6F15CDA5A84E0F93BB04D24F61727A8276AE58",
+        "zippedSize": "893 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86788,
+        "serial": "",
+        "goodTitle": "Rayman (World) (Beta 2).j64",
+        "crc": "254DD949",
+        "md5": "283E0EB1BEB4C6217D3BE9719EABACB8",
+        "sha1": "BA34DE71A8D278BA76BAD19964D2D886DDB94A2E",
+        "zippedSize": "1.39 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90562",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90562"
+  },
+  {
+    "id": 90561,
+    "name": "Rayman",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.51",
+    "media": [
+      {
+        "mediaId": 86787,
+        "serial": "",
+        "goodTitle": "Rayman (World).j64",
+        "crc": "A9F8A00E",
+        "md5": "C0EBFA0C65145BC59CA3BAD632D85A39",
+        "sha1": "D22912992FD966365A1221886E0FC5303EF04A59",
+        "zippedSize": "3.23 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90561",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90561"
+  },
+  {
+    "id": 90563,
+    "name": "Ruiner Pinball",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86789,
+        "serial": "",
+        "goodTitle": "Ruiner Pinball (USA, Europe).j64",
+        "crc": "5B6BB205",
+        "md5": "C162738BF2C602144D78987498C68A49",
+        "sha1": "E0DB2FDEA7F95743C1EF452B7D289F5FE8158E33",
+        "zippedSize": "1.72 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90563",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90563"
+  },
+  {
+    "id": 90564,
+    "name": "SkyCopter II",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86790,
+        "serial": "",
+        "goodTitle": "SkyCopter II (USA) (Proto).j64",
+        "crc": "4F464FA5",
+        "md5": "D128A5DD0BAC4DBAAB0FB402EFB2B0EE",
+        "sha1": "BA634A9869DF76FBDB16C4E1F90F1344B7987491",
+        "zippedSize": "1.45 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90564",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90564"
+  },
+  {
+    "id": 90565,
+    "name": "Slam Racer",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "0.1",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 88884,
+        "serial": "",
+        "goodTitle": "Slam Racer (USA) (Proto 1).j64",
+        "crc": "E3FDC8FF",
+        "md5": "8E245A0F377706E7DB9686F9E8EFD1E8",
+        "sha1": "FA414A7336C970CB19788E0F34764AD07DE520F0",
+        "zippedSize": "479 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86791,
+        "serial": "",
+        "goodTitle": "Slam Racer (USA) (Proto 2).j64",
+        "crc": "EF21492D",
+        "md5": "CB09A40F887904F422CA0407CC8EC842",
+        "sha1": "FC367736CAA9540BBAFE577422C98D5458C2D95C",
+        "zippedSize": "1.28 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90565",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90565"
+  },
+  {
+    "id": 90566,
+    "name": "Soccer Kid",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86792,
+        "serial": "",
+        "goodTitle": "Soccer Kid (World) (Beta).j64",
+        "crc": "42A13EC5",
+        "md5": "C803A3D9BB7C64C599143C0F6B1CAB96",
+        "sha1": "A738A2DF47F09C3BFDEDDFC01B35F3E8B5C5D99C",
+        "zippedSize": "1.37 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90566",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90566"
+  },
+  {
+    "id": 90567,
+    "name": "Speedster II",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86793,
+        "serial": "",
+        "goodTitle": "Speedster II (USA) (Proto).j64",
+        "crc": "F7CFE6E6",
+        "md5": "1B01E8EBFCF63A296DAEAE0C67D12CDD",
+        "sha1": "508692E1B9BB57CDEC35BB95829B23E49D6EC17E",
+        "zippedSize": "679 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90567",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90567"
+  },
+  {
+    "id": 90568,
+    "name": "Super Burnout",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.45",
+    "media": [
+      {
+        "mediaId": 86794,
+        "serial": "",
+        "goodTitle": "Super Burnout (World).j64",
+        "crc": "6F8B2547",
+        "md5": "5F3A11BC3452FDDF82C6548742467A35",
+        "sha1": "9A58BC0C8843FD00A2871C01B91FEC206408BF80",
+        "zippedSize": "1.9 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90568",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90568"
+  },
+  {
+    "id": 90570,
+    "name": "Supercross 3D",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86796,
+        "serial": "",
+        "goodTitle": "Supercross 3D (USA, Europe).j64",
+        "crc": "EC22F572",
+        "md5": "5F4752E493BFC18AC8DF1647BBC1FDBF",
+        "sha1": "C71E0BC9EEED8670C6E7CCC7A0FE3B815D7BAC83",
+        "zippedSize": "1.11 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90570",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90570"
+  },
+  {
+    "id": 90571,
+    "name": "Syndicate",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86797,
+        "serial": "",
+        "goodTitle": "Syndicate (World).j64",
+        "crc": "58272540",
+        "md5": "B81AF314F10A547680E17D3797DB0C81",
+        "sha1": "A226086571C857F3796FD664BBC2C8FE99C78224",
+        "zippedSize": "1.6 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90571",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90571"
+  },
+  {
+    "id": 90572,
+    "name": "Tempest 2000",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.8",
+    "media": [
+      {
+        "mediaId": 86798,
+        "serial": "",
+        "goodTitle": "Tempest 2000 (World).j64",
+        "crc": "6B2B95AD",
+        "md5": "602BC9953D3737B1BA52B2A0D9932F7C",
+        "sha1": "3828D2F953224D06B5FE7AB3644D6A75FDFE79E3",
+        "zippedSize": "1022 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90572",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90572"
+  },
+  {
+    "id": 90573,
+    "name": "Thea Realm Fighters",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "0.1",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 88885,
+        "serial": "",
+        "goodTitle": "Thea Realm Fighters (USA) (Proto 1).j64",
+        "crc": "85BE7E07",
+        "md5": "AD0A68FC6C54564AC1F00C36F507B38D",
+        "sha1": "07C76D3F4AE05B75EA7AD62147172FD146F4F876",
+        "zippedSize": "3 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86799,
+        "serial": "",
+        "goodTitle": "Thea Realm Fighters (USA) (Proto 2).j64",
+        "crc": "BB06D3C6",
+        "md5": "C41842AA3592D8AA07973476D7D706F3",
+        "sha1": "9AD03858597AA1E1FFF26250996B07D1A70D1296",
+        "zippedSize": "3.22 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90573",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90573"
+  },
+  {
+    "id": 90574,
+    "name": "Theme Park",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86800,
+        "serial": "",
+        "goodTitle": "Theme Park (World).j64",
+        "crc": "47EBC158",
+        "md5": "0D5F81F48DFFA2B511460A9852AA3B4A",
+        "sha1": "24DA4FE776AE9DAA86CF643C703EC0F399C77521",
+        "zippedSize": "1.64 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90574",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90574"
+  },
+  {
+    "id": 90575,
+    "name": "Tiny Toon Adventures",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86801,
+        "serial": "",
+        "goodTitle": "Tiny Toon Adventures (USA) (Proto).j64",
+        "crc": "F4ACBB04",
+        "md5": "322E89A674A188F8FDDD313D6FE7BF80",
+        "sha1": "841CE8AE1B71955D9B8DF3B80DA11FD40308EF5F",
+        "zippedSize": "1.04 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90575",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90575"
+  },
+  {
+    "id": 90576,
+    "name": "Total Carnage",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86802,
+        "serial": "",
+        "goodTitle": "Total Carnage (USA) (Beta).j64",
+        "crc": "8F80EDCF",
+        "md5": "7FBD1B0409050DDEABF7EF440BAF0180",
+        "sha1": "1EF1B86ABF725F32267BFA140DC049CE9BA92AEA",
+        "zippedSize": "2.38 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90576",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90576"
+  },
+  {
+    "id": 90577,
+    "name": "Towers II: Plight of the Stargazer",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86803,
+        "serial": "",
+        "goodTitle": "Towers II - Plight of the Stargazer (USA, Europe).j64",
+        "crc": "83A3FB5D",
+        "md5": "83D0248DE7D14684CB7C7457FCD1C608",
+        "sha1": "BBE7FFB97FC07CEBE53099C8ACCE01366D7F7E15",
+        "zippedSize": "1.51 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90577",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90577"
+  },
+  {
+    "id": 90579,
+    "name": "Trevor McFur in the Crescent Galaxy",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86805,
+        "serial": "",
+        "goodTitle": "Trevor McFur in the Crescent Galaxy (World) (Beta).j64",
+        "crc": "0A055EE0",
+        "md5": "4ADC06AF180E90D6F24D3F98096BBC3A",
+        "sha1": "2F0E950517D26C83408E5CF210098C0897725537",
+        "zippedSize": "1.49 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90579",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90579"
+  },
+  {
+    "id": 90578,
+    "name": "Trevor McFur in the Crescent Galaxy",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 88886,
+        "serial": "",
+        "goodTitle": "Trevor McFur in the Crescent Galaxy (World).j64",
+        "crc": "95143668",
+        "md5": "BB04EA04AEFA100D7E7F87F46DB71F57",
+        "sha1": "489B0FE9F070AD27F63A17AA8F0D2AFAA4DABDB3",
+        "zippedSize": "1.58 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      },
+      {
+        "mediaId": 86804,
+        "serial": "",
+        "goodTitle": "Trevor McFur in the Crescent Galaxy (World) (Rev A).j64",
+        "crc": "1E451446",
+        "md5": "BAFEBCBF5A0973FCF5C130C56FFEABB2",
+        "sha1": "88E86085932AF10DFB8C94032F73A5992A30B55C",
+        "zippedSize": "1.58 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90578",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90578"
+  },
+  {
+    "id": 90580,
+    "name": "Troy Aikman NFL Football",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86806,
+        "serial": "",
+        "goodTitle": "Troy Aikman NFL Football (World).j64",
+        "crc": "38A130ED",
+        "md5": "F5FCFB1B9A1E00BC5DCD6CC9FBE56577",
+        "sha1": "4C6A6432EA0BC198F900F4EBDB8A3A7A34475D84",
+        "zippedSize": "1.59 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90580",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90580"
+  },
+  {
+    "id": 90581,
+    "name": "Ultimate Brain Games",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86807,
+        "serial": "",
+        "goodTitle": "Ultimate Brain Games (USA) (Proto).j64",
+        "crc": "8FB54827",
+        "md5": "D2E607CA59070C89B500D5F2A29C4F69",
+        "sha1": "81294BE39297D0BAD85553510974DF6465557FB8",
+        "zippedSize": "764 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90581",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90581"
+  },
+  {
+    "id": 90582,
+    "name": "Ultra Vortek",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86808,
+        "serial": "",
+        "goodTitle": "Ultra Vortek (World).j64",
+        "crc": "0F6A1C2C",
+        "md5": "5F2115D0BDCAE4F3AA8E832F23F4EBDD",
+        "sha1": "311E41EBBA1B78F514BF16789DDB7E7E8DFB47FF",
+        "zippedSize": "3.03 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90582",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90582"
+  },
+  {
+    "id": 90583,
+    "name": "Ultra Vortex",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1995-03-20",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86809,
+        "serial": "",
+        "goodTitle": "Ultra Vortex (World) (Beta) (1995-03-20).j64",
+        "crc": "A27823D8",
+        "md5": "31517113ADD13D1FF766A4C2A58F4675",
+        "sha1": "E3BD433BC4A573F3B05652239A6614C3878A04D1",
+        "zippedSize": "3 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90583",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90583"
+  },
+  {
+    "id": 90584,
+    "name": "Val d&#039;Isere Skiing and Snowboarding",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86810,
+        "serial": "",
+        "goodTitle": "Val d'Isere Skiing and Snowboarding (World).j64",
+        "crc": "C9608717",
+        "md5": "1F1145E1042B8CC062C417798392D251",
+        "sha1": "02253D93EEF375C8334F1F77A2D8B72FFF7A94C6",
+        "zippedSize": "1.49 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90584",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90584"
+  },
+  {
+    "id": 90585,
+    "name": "Virtual VCS",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86811,
+        "serial": "",
+        "goodTitle": "Virtual VCS (USA) (Proto).j64",
+        "crc": "59A8863F",
+        "md5": "56049459C330C7557254747065377B10",
+        "sha1": "2AB78090E8AFD985CA4FE54DA8DAEF7E125550FA",
+        "zippedSize": "176 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90585",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90585"
+  },
+  {
+    "id": 90586,
+    "name": "White Men Can&#039;t Jump",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86812,
+        "serial": "",
+        "goodTitle": "White Men Can't Jump (USA, Europe).j64",
+        "crc": "14915F20",
+        "md5": "22DD3645E3EA99F303694EB5F157CE06",
+        "sha1": "4D16596AC2D991435599E1FE03292ADFB25C346D",
+        "zippedSize": "3.28 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90586",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90586"
+  },
+  {
+    "id": 90587,
+    "name": "Wolfenstein 3D",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": "9.7",
+    "media": [
+      {
+        "mediaId": 86813,
+        "serial": "",
+        "goodTitle": "Wolfenstein 3D (World).j64",
+        "crc": "E91BD644",
+        "md5": "3584CB83461C8666A3F28EA0C431A3DB",
+        "sha1": "EE553176F0A32683B517B84B12C6FAE13C15C3D0",
+        "zippedSize": "1.26 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90587",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90587"
+  },
+  {
+    "id": 90588,
+    "name": "Zero 5",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86814,
+        "serial": "",
+        "goodTitle": "Zero 5 (USA) (Beta).j64",
+        "crc": "691B54BA",
+        "md5": "E88A3CAAF636CE00171C41D46B31D19D",
+        "sha1": "092AAEF3226F026B00A4140D998E820A67E986C1",
+        "zippedSize": "1.24 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90588",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90588"
+  },
+  {
+    "id": 90589,
+    "name": "Zool 2",
+    "system": "Jaguar",
+    "region": "World",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86815,
+        "serial": "",
+        "goodTitle": "Zool 2 (World).j64",
+        "crc": "8975F48B",
+        "md5": "780C0DD04407145B1C436ADEA406B5AC",
+        "sha1": "32FF3811F8F6DF8A2BB56165C62227A3A480E55C",
+        "zippedSize": "1.96 MB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90589",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90589"
+  },
+  {
+    "id": 90590,
+    "name": "Zoop",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86816,
+        "serial": "",
+        "goodTitle": "Zoop (USA, Europe).j64",
+        "crc": "C5562581",
+        "md5": "014E52819FC3D8ECBD0A1E71B80FEB42",
+        "sha1": "52EC786F7536AB043DC24725AF94068CAD2B0EC3",
+        "zippedSize": "631 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90590",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90590"
+  },
+  {
+    "id": 90591,
+    "name": "Zzyorxx II",
+    "system": "Jaguar",
+    "region": "USA",
+    "version": "1.0",
+    "rating": null,
+    "media": [
+      {
+        "mediaId": 86817,
+        "serial": "",
+        "goodTitle": "Zzyorxx II (USA) (Demo).j64",
+        "crc": "C8C7E4C7",
+        "md5": "FB062F28EEC0FEECE9CCECC767F39B10",
+        "sha1": "CC020AA6E9D596B60CEA691D7B0A3C8536873079",
+        "zippedSize": "88 KB",
+        "altZippedSize": "0 KB",
+        "altZipped2Size": "0 KB"
+      }
+    ],
+    "formats": [
+      {
+        "value": "0",
+        "label": ".7z",
+        "description": "Compressed archive"
+      }
+    ],
+    "screenshotUrl": "https://dl.vimm.net/image.php?type=screen&id=90591",
+    "boxArtUrl": "https://dl.vimm.net/image.php?type=box&id=90591"
+  }
+]

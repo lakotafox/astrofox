@@ -1,26 +1,90 @@
 @import "tailwindcss";
+@import "nes.css/css/nes.min.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-nes-black: #212529;
+  --color-nes-dark: #1a1a2e;
+  --color-nes-darker: #0f0f1a;
+  --color-nes-white: #f8f8f8;
+  --color-nes-blue: #209cee;
+  --color-nes-green: #92cc41;
+  --color-nes-yellow: #f7d51d;
+  --color-nes-red: #e76e55;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Press Start 2P is THE NES.css font */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Press Start 2P", cursive;
+  background-color: transparent;
+  color: var(--color-nes-white);
+  font-size: 14px;
+  line-height: 1.8;
+  image-rendering: pixelated;
+}
+
+/* NES containers: transparent so grid shows through (pixel borders have notched corners) */
+.nes-container,
+.nes-container.is-dark {
+  background-color: transparent;
+  color: var(--color-nes-white);
+}
+
+.nes-container.is-dark.with-title > .title {
+  background-color: transparent;
+}
+
+/* Pixel-perfect custom scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-nes-darker);
+}
+::-webkit-scrollbar-thumb {
+  background: #555;
+  border: 2px solid var(--color-nes-darker);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #777;
+}
+
+/* Pixelated star background */
+.pixel-stars {
+  background-image:
+    radial-gradient(2px 2px at 10% 15%, #fff 50%, transparent 50%),
+    radial-gradient(2px 2px at 25% 60%, #fff 50%, transparent 50%),
+    radial-gradient(2px 2px at 45% 8%, #fff 50%, transparent 50%),
+    radial-gradient(2px 2px at 65% 75%, #fff 50%, transparent 50%),
+    radial-gradient(2px 2px at 80% 30%, #fff 50%, transparent 50%),
+    radial-gradient(2px 2px at 90% 85%, #fff 50%, transparent 50%),
+    radial-gradient(2px 2px at 5% 90%, rgba(255,255,255,0.5) 50%, transparent 50%),
+    radial-gradient(2px 2px at 35% 40%, rgba(255,255,255,0.4) 50%, transparent 50%),
+    radial-gradient(2px 2px at 55% 55%, rgba(255,255,255,0.5) 50%, transparent 50%),
+    radial-gradient(2px 2px at 72% 12%, rgba(255,255,255,0.6) 50%, transparent 50%),
+    radial-gradient(2px 2px at 95% 50%, rgba(255,255,255,0.4) 50%, transparent 50%),
+    radial-gradient(2px 2px at 15% 45%, rgba(255,255,255,0.3) 50%, transparent 50%);
+}
+
+/* Blink animation for cursor/indicators */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+.blink {
+  animation: blink 1s step-end infinite;
+}
+
+/* Link styling override for dark bg */
+a {
+  color: var(--color-nes-blue);
+}
+a:hover {
+  color: var(--color-nes-green);
+}
+
+/* Section titles */
+.section-title {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
